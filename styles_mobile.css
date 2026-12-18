@@ -1,0 +1,13 @@
+/* styles_mobile.css - Mobile overrides for dashboard */
+@media (max-width: 900px) {
+    .body_container {
+        margin-left: 0 !important;
+    }
+    .main_sidemenu {
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+    }
+    .main_sidemenu.open {
+        transform: translateX(0);
+    }
+}

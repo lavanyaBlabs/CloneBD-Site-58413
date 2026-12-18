@@ -1,0 +1,223 @@
+<IfModule mod_rewrite.c>
+Options +FollowSymLinks -MultiViews
+RewriteEngine On
+RewriteBase /CloneBD-Site-58413/
+
+# Block direct HTTP access to sensitive files and folders (Security C-2)
+<FilesMatch "^(\.env|\.git|\.gitignore|composer\.(json|lock)|package(-lock)?\.json|.*\.sql|.*\.bak|.*\.backup|.*\.log)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order deny,allow
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+RewriteRule ^(db|backups|\.git)(/.*)?$ - [F,L]
+RewriteRule ^(\.env|.*\.sql|composer\.(json|lock))$ - [F,L]
+
+# Route /logout, /logout.php, /account/logout
+RewriteRule ^account/logout/?$ logout.php [L,QSA]
+RewriteRule ^logout/?$ logout.php [L,QSA]
+RewriteRule ^logout\.php/?$ logout.php [L,QSA]
+
+# Route /uploads/pictures/profile to pictures/profile if local file exists
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^uploads/forms/(.*)$ uploads/forms/$1 [L]
+
+RewriteCond %{DOCUMENT_ROOT}/CloneBD-Site-58413/pictures/profile/$1 -f
+RewriteRule ^uploads/pictures/profile/(.*)$ pictures/profile/$1 [L]
+
+# Fallback to BD Cloud for missing uploads and images
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^uploads/news-pictures/(.*)$ uploads/news-pictures/445-chennai-blog-post-image-20261003120420.webp [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^uploads/forms/(.*)$ https://stitchshe.directoryup.com/uploads/forms/$1 [R=302,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^uploads/pictures/profile/(.*)$ https://stitchshe.directoryup.com/uploads/pictures/profile/$1 [R=302,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^images/(.*)$ https://stitchshe.directoryup.com/images/$1 [R=302,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/CloneBD-Site-58413/photos/display/$1 -f
+RewriteRule ^photos/main/(.*)$ photos/display/$1 [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^photos/main/(.*)$ https://stitchshe.directoryup.com/photos/main/$1 [R=302,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^photos/display/(.*)$ https://stitchshe.directoryup.com/photos/display/$1 [R=302,L]
+
+# Route /account/home, /account/upgrade, /account/upgrade/:id, and /account/login
+RewriteRule ^account/home/?$ account/home.php [L,QSA]
+RewriteRule ^account/upgrade/([^/]+)/?$ account/upgrade.php?plan_id=$1 [L,QSA]
+RewriteRule ^account/upgrade/?$ account/upgrade.php [L,QSA]
+RewriteRule ^account/login/?$ login.php [L,QSA]
+
+# Route /account/contact to account/contact.php
+RewriteRule ^account/contact/?$ account/contact.php [L,QSA]
+
+# Route /account/profile to account/profile.php
+RewriteRule ^account/profile/?$ account/profile.php [L,QSA]
+
+# Route /account/resume to account/resume.php
+RewriteRule ^account/resume/?$ account/resume.php [L,QSA]
+
+# Route /account/about and /account/rabout to account/about.php
+RewriteRule ^account/about/?$ account/about.php [L,QSA]
+RewriteRule ^account/rabout/?$ account/about.php [L,QSA]
+
+# Route /account/locations to account/locations.php
+RewriteRule ^account/locations/?$ account/locations.php [L,QSA]
+
+# Route /account/stats to account/stats.php (B-15)
+RewriteRule ^account/stats/?$ account/stats.php [L,QSA]
+
+# Route /leads and /account/leads to account/leads.php (B-15)
+RewriteRule ^account/leads/?$ account/leads.php [L,QSA]
+RewriteRule ^leads/?$ account/leads.php [L,QSA]
+
+# Route /billing and /account/billing to account/billing.php (B-15)
+RewriteRule ^account/billing/?$ account/billing.php [L,QSA]
+RewriteRule ^billing/?$ account/billing.php [L,QSA]
+
+# Route /changelisting and /account/changelisting to account/changelisting.php (B-15)
+RewriteRule ^account/changelisting/?$ account/changelisting.php [L,QSA]
+RewriteRule ^changelisting/?$ account/changelisting.php [L,QSA]
+
+# Route /password and /account/password to account/password.php (B-15)
+RewriteRule ^account/password/?$ account/password.php [L,QSA]
+RewriteRule ^password/?$ account/password.php [L,QSA]
+
+# Route /toolbox, /account/toolbox, /business-toolkit to account/business-toolkit.php (B-15)
+RewriteRule ^account/business-toolkit/?$ account/business-toolkit.php [L,QSA]
+RewriteRule ^account/toolbox/?$ account/business-toolkit.php [L,QSA]
+RewriteRule ^toolbox/?$ account/business-toolkit.php [L,QSA]
+RewriteRule ^business-toolkit/?$ account/business-toolkit.php [L,QSA]
+
+# Route /recommendations and /account/recommendations to account/recommendations.php
+RewriteRule ^account/recommendations/?$ account/recommendations.php [L,QSA]
+RewriteRule ^recommendations/?$ account/recommendations.php [L,QSA]
+
+# Route /account/events and /account/events/view to account/events/view.php
+RewriteRule ^account/events/?$ account/events/view.php [L,QSA]
+RewriteRule ^account/events/view/?$ account/events/view.php [L,QSA]
+
+# Route /account/events/add to account/events/add.php
+RewriteRule ^account/events/add/?$ account/events/add.php [L,QSA]
+
+# Route /account/events actions (edit, copy, delete)
+RewriteRule ^account/events/edit/([A-Za-z0-9_-]+)/?$ account/events/add.php?post_id=$1 [L,QSA]
+RewriteRule ^account/events/copy/([A-Za-z0-9_-]+)/?$ account/events/view.php?action=clone&post_id=$1 [L,QSA]
+RewriteRule ^account/events/delete/([A-Za-z0-9_-]+)/?$ account/events/view.php?action=delete&post_id=$1 [L,QSA]
+
+# Route /account/properties
+RewriteRule ^account/properties/?$ account/properties/view.php [L,QSA]
+RewriteRule ^account/properties/view/?$ account/properties/view.php [L,QSA]
+RewriteRule ^account/properties/(newgroup|add)/?$ account/properties/newgroup.php [L,QSA]
+RewriteRule ^account/properties/editgroup/([A-Za-z0-9_-]+)/?$ account/properties/newgroup.php?token=$1 [L,QSA]
+RewriteRule ^account/properties/addphotos/([A-Za-z0-9_-]+)/?$ account/properties/view.php?action=edit&tab=upload&token=$1 [L,QSA]
+RewriteRule ^account/properties/deletegroup/([A-Za-z0-9_-]+)/?$ account/properties/view.php?action=delete&token=$1 [L,QSA]
+
+# Route /account Member Posts for remaining Single Post Types
+RewriteRule ^account/(audio|coupons|jobs|videos|blog|articles|discussions|additional_locations|sub-accounts)/?$ account/posts/view.php?type=$1 [L,QSA]
+RewriteRule ^account/(audio|coupons|jobs|videos|blog|articles|discussions|additional_locations|sub-accounts)/view/?$ account/posts/view.php?type=$1 [L,QSA]
+RewriteRule ^account/(audio|coupons|jobs|videos|blog|articles|discussions|additional_locations|sub-accounts)/(add|add\.php)/?$ account/posts/add.php?type=$1 [L,QSA]
+RewriteRule ^account/(audio|coupons|jobs|videos|blog|articles|discussions|additional_locations|sub-accounts)/edit/([0-9]+)/?$ account/posts/add.php?type=$1&post_id=$2 [L,QSA]
+
+# Route /account Member Posts for remaining Multi-Item Group Post Types
+RewriteRule ^account/posts/(newgroup|newgroup\.php)/?$ account/posts/newgroup.php?type=photo-albums [L,QSA]
+RewriteRule ^account/(classifieds|photo-albums|products|digital-products)/?$ account/posts/viewgroup.php?type=$1 [L,QSA]
+RewriteRule ^account/(classifieds|photo-albums|products|digital-products)/view/?$ account/posts/viewgroup.php?type=$1 [L,QSA]
+RewriteRule ^account/(classifieds|photo-albums|products|digital-products)/(newgroup|newgroup\.php|add|add\.php)/?$ account/posts/newgroup.php?type=$1 [L,QSA]
+RewriteRule ^account/classifieds/(editgroup|edit)/([0-9]+)/?$ account/posts/newgroup.php?type=classifieds&group_id=$2 [L,QSA]
+RewriteRule ^account/(classifieds|photo-albums|products|digital-products)/(editgroup|edit)/([0-9]+)/?$ account/posts/newgroup.php?type=$1&group_id=$2 [L,QSA]
+
+# Route public search results and detail pages for all 14 post types
+RewriteRule ^(events|properties|audio|classifieds|coupons|jobs|photo-albums|products|videos|blog|articles|discussions|additional_locations|digital-products)/?$ member-posts.php?type=$1 [L,QSA]
+RewriteRule ^(events|properties|audio|classifieds|coupons|jobs|photo-albums|products|videos|blog|articles|discussions|additional_locations|digital-products)/([^/]+)/?$ member-posts.php?type=$1&slug=$2 [L,QSA]
+
+# Route autosuggest endpoint
+RewriteRule ^api/suggest/json/get/(.*)$ api-suggest.php?rules=$1 [B,L,QSA]
+RewriteRule ^api/suggest/json/get/?$ api-suggest.php [B,L,QSA]
+
+# Route data widgets HTML & JSON API (e.g. Add to Favorites Button)
+RewriteRule ^api/data/html/get/data_widgets/widget_name/?$ api-widgets.php [L,QSA]
+RewriteRule ^api/data/html/get/data_widgets/widget_name/(.*)$ api-widgets.php?name=$1 [L,QSA]
+RewriteRule ^api/widget/json/get/(.*)$ api-widgets.php?name=$1 [L,QSA]
+RewriteRule ^api/widget/html/get/(.*)$ api-widgets.php?name=$1 [L,QSA]
+
+# Route internal WAPI mock
+RewriteRule ^wapi/widget/?$ member-posts/wapi-widget.php [L,QSA]
+
+# Route /login to login.php
+RewriteRule ^login/?$ login.php [L,QSA]
+
+# Route /sitesearch to sitesearch.php
+RewriteRule ^sitesearch/?$ sitesearch.php [L,QSA]
+
+# Route /search_results to search_results.php
+RewriteRule ^search_results/?$ search_results.php [L,QSA]
+
+# Route /about/contact, /contact, /contact-us to contact-us.php
+RewriteRule ^about/contact/?$ contact-us.php [L,QSA]
+RewriteRule ^contact/?$ contact-us.php [L,QSA]
+RewriteRule ^contact-us/?$ contact-us.php [L,QSA]
+RewriteRule ^contract-us/?$ contact-us.php [L,QSA]
+
+# Route /getmatched to getmatched.php
+RewriteRule ^getmatched/?$ getmatched.php [L,QSA]
+
+# Route /checkout and /checkout/:id_or_slug to checkout.php
+RewriteRule ^checkout/?$ checkout.php [L,QSA]
+RewriteRule ^checkout/([^/]+)/?$ checkout.php?subscription_id=$1 [L,QSA]
+
+# Route /pricing to pricing.php
+RewriteRule ^pricing/?$ pricing.php [L,QSA]
+
+# Route member contact page (e.g. /india/.../contact.php or /connect) to contact.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(?!account/)(.*)/(contact\.php|connect)/?$ contact.php?member_slug=$1 [L,QSA]
+
+# Route member write a review page (e.g. /india/.../writeareview or /writeareview.php) to writeareview.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(?!account/)(.*)/(writeareview(\.php)?)/?$ writeareview.php?member_slug=$1 [L,QSA]
+
+# Route /get-a-quote to get-a-quote.php (Task 9 Web Page Builder page)
+RewriteRule ^get-a-quote/?$ get-a-quote.php [L,QSA]
+
+# Route /joins to joins.php (Task 10 Web Page Builder page)
+RewriteRule ^joins/?$ joins.php [L,QSA]
+
+# Route /developerlisting to developerlisting.php (Task 28 Web Page Builder page)
+RewriteRule ^developerlisting/?$ developerlisting.php [L,QSA]
+
+# Route /businesslisting to businesslisting.php (Task 29 Web Page Builder page)
+RewriteRule ^businesslisting/?$ businesslisting.php [L,QSA]
+
+# Route /agencylisting to agencylisting.php (Task 30 Web Page Builder page)
+RewriteRule ^agencylisting/?$ agencylisting.php [L,QSA]
+
+# Route /freelancinglisting to freelancinglisting.php (Task 31 Web Page Builder page)
+RewriteRule ^freelancinglisting/?$ freelancinglisting.php [L,QSA]
+
+# Route /form to form.php (Web Page Builder page with [form=form_testing])
+RewriteRule ^form/?$ form.php [L,QSA]
+
+# Route /my-tickets to my-tickets.php (Task 43 Buyer Dashboard)
+RewriteRule ^my-tickets/?$ my-tickets.php [L,QSA]
+
+# Route /my-event-bookings to my-event-bookings.php (Task 44 Seller Dashboard)
+RewriteRule ^my-event-bookings/?$ my-event-bookings.php [L,QSA]
+
+# Route member profile URLs (e.g. india/*, united-states/*, pro/*) to profile_view.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ profile_view.php?filename=$1 [B,L,QSA]
+</IfModule>

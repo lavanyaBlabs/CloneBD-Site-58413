@@ -1,0 +1,24 @@
+# FORM MANAGER FIX APPROVAL CHECKLIST
+
+**Project:** Brilliant Directories Localhost Clone (Site 58413)  
+**Workspace:** `C:\xampp\htdocs\CloneBD-Site-58413`  
+**Status:** ALL FIXES PENDING USER APPROVAL (NO CHANGES IMPLEMENTED)
+
+---
+
+| Change ID | Description | Affected File(s) | Affected Form(s) | Expected Impact | Risk Level | Approval Status |
+|---|---|---|---|---|---|---|
+| **CHG-01** | Refactor `renderBdPropertyListingFormHtml()` to dynamically iterate over `$fields` instead of rendering 100% hardcoded HTML. | `api-contact-form.php` (L1985–2390) | Feature - Properties (`[form=property_listing]`) | Enables field reordering, renaming, adding, and visibility toggles on frontend. | Low | **PENDING** |
+| **CHG-02** | Align Form IDs dynamically for `whmcs_signup_paid` (ID 63) and `event_fields` (ID 56); remove hardcoded IDs 22 and 31. | `formBuilder.php` (L14, L20, L1986, L1989), `api-contact-form.php` (L357, L362, L5525) | Member - Sign Up - Paid, Feature - Events | Fixes silent failure where Form Settings updates affected 0 database rows. | Low | **PENDING** |
+| **CHG-03** | Remove debug backdoor `$_GET['user_id']` that allows unauthenticated login bypass and account takeover. | `account/about.php` (L14–22), `account/contact.php` (L14–22) | Listing - About - Member, Listing - Contact Details - Member | Closes critical IDOR vulnerability; enforces genuine session authentication. | Low | **PENDING** |
+| **CHG-04** | Implement CSRF token verification on `save_form_fields` and `save_form_settings` actions in Form Builder. | `formBuilder.php` (L1336–1750, L1950–2050) | All 9 Forms | Protects admin Form Builder against Cross-Site Request Forgery attacks. | Low | **PENDING** |
+| **CHG-05** | Remove `ensureEighteenEmptyCards()` function which injects 18 fake mock cards into JavaScript. | `formBuilder.php` (L8153–8200, L2850–2865) | Listing - Contact Details - Member | Form Builder UI displays only real database fields (43 fields); conforms to Rule 2. | Low | **PENDING** |
+| **CHG-06** | Remove hardcoded fallback user ID `445` from submission handlers; return explicit authentication error when session is absent. | `api-contact-form.php` (L7074, L7204, L7347) | Listing - About, Listing - Contact Details, Listing - Listing Details | Prevents unauthorized or unauthenticated requests from overwriting member 445 data. | Low | **PENDING** |
+| **CHG-07** | Decouple local MySQL field insertion from external BD API calls so local saves succeed even if BD API is unreachable. | `formBuilder.php` (L1660–1665) | All 9 Forms | Admin can add and save fields locally during offline development or BD downtime. | Low | **PENDING** |
+| **CHG-08** | Implement 5-minute caching and pagination safety limit for BD API `form_fields/get` sync requests. | `api-contact-form.php` (L159–175) | All 9 Forms | Eliminates 30s+ UI freezing caused by 50 sequential cURL requests. | Low | **PENDING** |
+| **CHG-09** | Enforce `field_input_view` in `renderBdFormShortcode()` to hide fields on public frontend when toggled OFF in Form Manager. | `api-contact-form.php` (L5610–5750) | Website - Contact Us, Website - Lead Form - Get Matched | Hiding fields in Form Manager properly removes them from the public site. | Low | **PENDING** |
+| **CHG-10** | Correct database `forms` table record for `form_id = 6`: update `short_code` to `[form=contact_form]` and `form_table` to `form_inquiries`. | Database `forms` table (`form_id = 6`) | Website - Contact Us (`[form=contact_form]`) | Aligns database metadata with runtime submission storage table. | Very Low | **PENDING** |
+| **CHG-11** | Move default options for `lead_preferred_day` and `lead_preferred_time` from PHP code into MySQL `field_options` column. | `formBuilder.php` (L420–445), DB `form_fields` | Website - Lead Form - Get Matched | Eliminates PHP hardcoding; makes dropdown options fully customizable via UI. | Very Low | **PENDING** |
+| **CHG-12** | Fix typo variable name `$formName` to `$targetFormName` in `createFieldInBdApi()`. | `api-contact-form.php` (L10748) | Feature - Events (`[form=event_fields]`) | Eliminates `Undefined variable: formName` PHP notices during API operations. | Very Low | **PENDING** |
+| **CHG-13** | Add `whmcs_signup_paid` (63) and `signup_free` (13) to `$resolvedFormId` mapping in `createFieldInBdApi()`. | `api-contact-form.php` (L10722) | Member - Sign Up - Free, Member - Sign Up - Paid | Ensures new fields created for signup forms are sent to BD under correct Form ID. | Very Low | **PENDING** |
+| **CHG-14** | Refactor `renderBdEventFormHtml()` to dynamically order known fields based on `field_order` and respect `field_input_view`. | `api-contact-form.php` (L1540–1800) | Feature - Events (`[form=event_fields]`) | Allows admin to reorder event fields and hide specific event inputs from frontend. | Low | **PENDING** |

@@ -1,0 +1,70 @@
+{
+    "customized": [
+        {
+            "form_name": "copy_of_classified_fields",
+            "form_title": "Copy of Feature - Classifieds"
+        },
+        {
+            "form_name": "copy_of_event_fields",
+            "form_title": "Copy of Feature - Events"
+        },
+        {
+            "form_name": "blog_article_fields",
+            "form_title": "Feature - Blog Articles"
+        },
+        {
+            "form_name": "classified_fields",
+            "form_title": "Feature - Classifieds"
+        },
+        {
+            "form_name": "coupon_fields",
+            "form_title": "Feature - Coupons"
+        },
+        {
+            "form_name": "digital_products_fields",
+            "form_title": "Feature - Digital Products"
+        },
+        {
+            "form_name": "discussion_fields",
+            "form_title": "Feature - Discussions"
+        },
+        {
+            "form_name": "event_fields",
+            "form_title": "Feature - Events"
+        },
+        {
+            "form_name": "job_fields",
+            "form_title": "Feature - Jobs"
+        },
+        {
+            "form_name": "member_article_fields",
+            "form_title": "Feature - Member Articles"
+        },
+        {
+            "form_name": "photo_album_fields",
+            "form_title": "Feature - Photos"
+        },
+        {
+            "form_name": "product_album_fields",
+            "form_title": "Feature - Products"
+        },
+        {
+            "form_name": "property_listing",
+            "form_title": "Feature - Properties"
+        },
+        {
+            "form_name": "soundcloud_fields",
+            "form_title": "Feature - Soundcloud"
+        },
+        {
+            "form_name": "video_fields",
+            "form_title": "Feature - Videos"
+        }
+    ],
+    "default": [
+        {
+            "form_name": "photo_fields",
+            "form_title": "Feature - Photo Fields"
+        }
+    ]
+}

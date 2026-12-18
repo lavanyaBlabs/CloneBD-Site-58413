@@ -1,0 +1,24 @@
+/* Module 6 Member Posts Stylesheet */
+:root {
+    --bd-primary: #1e3a8a;
+    --bd-primary-hover: #1e40af;
+    --bd-bg: #f4f6f9;
+    --bd-card-bg: #ffffff;
+    --bd-border: #e5e7eb;
+    --bd-text: #1f2937;
+    --bd-text-muted: #6b7280;
+}
+
+body {
+    background: var(--bd-bg);
+    color: var(--bd-text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.manage-post-table, .card-table {
+    background: var(--bd-card-bg);
+    border: 1px solid var(--bd-border);
+    border-radius: 8px;
+    overflow: hidden;
+}
+

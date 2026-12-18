@@ -1,0 +1,1468 @@
+﻿{
+    "Additional Field Inventory":  [
+                                       {
+                                           "Row":  1,
+                                           "Cells":  {
+                                                         "A":  "Admin Page name",
+                                                         "B":  "Tab Name",
+                                                         "C":  "Field name",
+                                                         "D":  "DB table",
+                                                         "E":  "DB column name",
+                                                         "F":  "API endpoint detail",
+                                                         "G":  "Describe what this field does",
+                                                         "H":  "Website functionality \u0026 frontend impact",
+                                                         "I":  "Relation of data with other tables and how"
+                                                     }
+                                       },
+                                       {
+                                           "Row":  2,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Form Title (setting_form_title)",
+                                                         "D":  "forms",
+                                                         "E":  "form_title",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Sets the display title/headline for the selected form.",
+                                                         "H":  "Changes the title shown above the rendered form on the corresponding public/account page; does not change the form\u0027s system identifier.",
+                                                         "I":  "Stored in forms row selected by form_id; form_name identifies the form configuration."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  3,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Form Action Type (setting_form_action_type)",
+                                                         "D":  "forms",
+                                                         "E":  "form_action_type",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Selects the post-submit behavior/action type (e.g. notification flow).",
+                                                         "H":  "Controls what the visitor sees/what processing path follows successful submission; exact behavior depends on the action type handler.",
+                                                         "I":  "Stored in forms; used by form rendering/submission configuration."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  4,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Success Message (setting_form_success_message)",
+                                                         "D":  "users_meta",
+                                                         "E":  "value (key=form_success_message; database=\u0027forms\u0027, database_id=form_id)",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Message displayed after a successful form submission.",
+                                                         "H":  "Changes the confirmation message shown to the visitor after submitting the form.",
+                                                         "I":  "Application-level relation: users_meta.database=\u0027forms\u0027 and database_id maps to forms.form_id; key identifies the setting."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  5,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Email User On (setting_form_email_on)",
+                                                         "D":  "forms",
+                                                         "E":  "form_email_on",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Enables/disables the automated email notification to the submitting user.",
+                                                         "H":  "When enabled, submission can trigger a confirmation email; impacts user-facing email communication, not form layout.",
+                                                         "I":  "Stored in forms; email_template selects the user notification template."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  6,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "User Email Template (setting_email_template)",
+                                                         "D":  "forms",
+                                                         "E":  "email_template",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Selects the email template used for the user notification.",
+                                                         "H":  "Changes the content/template of the confirmation email sent after form submission.",
+                                                         "I":  "Stored in forms; logically references an email template identifier/name; no enforced FK shown in schema."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  7,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Admin Email On (setting_email_admin)",
+                                                         "D":  "forms",
+                                                         "E":  "email_admin",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Enables/disables admin notification email for submissions.",
+                                                         "H":  "Controls whether administrators receive an email when a visitor submits the form.",
+                                                         "I":  "Stored in forms; recipient address is configured by form_email_recipient."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  8,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Admin Email Template (setting_email_template_admin)",
+                                                         "D":  "forms",
+                                                         "E":  "email_template_admin",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Selects the email template used for admin submission notifications.",
+                                                         "H":  "Changes the notification message received by admins; no direct public-page layout effect.",
+                                                         "I":  "Stored in forms; logical reference to email template identifier/name, no FK constraint confirmed."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  9,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Admin Notification Recipients (setting_form_email_recipient)",
+                                                         "D":  "forms",
+                                                         "E":  "form_email_recipient",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Stores one or more admin email addresses to notify when the form is submitted.",
+                                                         "H":  "Changes who receives admin notification emails; no visual change to the public form.",
+                                                         "I":  "Stored in forms; used with email_admin and email_template_admin."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  10,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Form System Name (setting_form_name)",
+                                                         "D":  "forms",
+                                                         "E":  "form_name",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings; GET formBuilder.php?form_name={form_name}",
+                                                         "G":  "Stable machine-readable name used to load the form configuration and fields.",
+                                                         "H":  "Selects which form is loaded on account/public pages and which form-specific field set is rendered.",
+                                                         "I":  "forms.form_name is matched to form_fields.form_name; also used to choose form ID mappings and BD sync target."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  11,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Form Layout (setting_form_layout)",
+                                                         "D":  "forms",
+                                                         "E":  "form_layout",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Selects the form layout template (e.g. Bootstrap vertical layout).",
+                                                         "H":  "Changes field arrangement and overall form structure on the frontend; may affect responsive layout.",
+                                                         "I":  "Stored in forms; layout is consumed by form renderer."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  12,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Field Placeholder Default (setting_field_placeholder)",
+                                                         "D":  "forms",
+                                                         "E":  "No direct forms column identified (settings/fallback)",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings (included in client settings payload only if supported)",
+                                                         "G":  "Controls whether input placeholders are used as a default display behavior.",
+                                                         "H":  "Can affect placeholder text visibility in generated inputs; each field\u0027s own field_placeholder remains the per-field source.",
+                                                         "I":  "No direct relational column identified in forms schema; per-field placeholders are stored in form_fields.field_placeholder."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  13,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Form CSS Class (setting_form_class)",
+                                                         "D":  "forms",
+                                                         "E":  "form_class",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Sets the CSS class attribute applied to the generated form.",
+                                                         "H":  "Changes which CSS styling rules apply to the form container and may affect spacing, width, and responsive appearance.",
+                                                         "I":  "Stored in forms; consumed by the form HTML renderer."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  14,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Form Element ID (setting_form_element_id)",
+                                                         "D":  "forms",
+                                                         "E":  "form_element_id",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Sets the HTML id attribute for the form element.",
+                                                         "H":  "Allows page CSS/JavaScript to target the form; can change styling or client-side behavior when selectors depend on this ID.",
+                                                         "I":  "Stored in forms; referenced by frontend markup/JS selectors."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  15,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Form Shortcode (setting_short_code)",
+                                                         "D":  "forms",
+                                                         "E":  "short_code",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Stores the shortcode used to embed the selected form in page/widget content.",
+                                                         "H":  "Changes the embed token used by the site to place the form; affects where the form appears if page content uses this shortcode.",
+                                                         "I":  "Stored in forms; referenced by page/widget content as a string; no direct FK."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  16,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Form Inline Style (setting_form_style)",
+                                                         "D":  "forms",
+                                                         "E":  "form_style",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Stores inline/custom CSS style content for the form.",
+                                                         "H":  "Can directly change form colors, spacing, typography, and field appearance on the frontend.",
+                                                         "I":  "Stored in forms and applied by form rendering; no separate style table."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  17,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Form URL (setting_form_url)",
+                                                         "D":  "forms",
+                                                         "E":  "form_url",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Stores the form action/target URL used by the configured form.",
+                                                         "H":  "Can change the destination receiving the form submission; incorrect URL can prevent submission.",
+                                                         "I":  "Stored in forms; interpreted with form_action and form_target."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  18,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Form Action Container (setting_form_action_div)",
+                                                         "D":  "forms",
+                                                         "E":  "form_action_div",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Identifies the target container/div used by configured form action behavior.",
+                                                         "H":  "Can change where success/error output or action response is placed on the page, depending on action handler.",
+                                                         "I":  "Stored in forms; used alongside form_action_type."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  19,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Submission Table (setting_form_table)",
+                                                         "D":  "forms",
+                                                         "E":  "form_table",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Specifies the destination table for the form\u0027s configured data write.",
+                                                         "H":  "Changes which backend table receives submitted values when the selected form action supports table writes; incorrect mapping can break saving.",
+                                                         "I":  "Stored in forms; form_database and table_index describe the target data store/key."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  20,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Settings",
+                                                         "C":  "Submission Table Index (setting_table_index)",
+                                                         "D":  "forms",
+                                                         "E":  "table_index",
+                                                         "F":  "POST formBuilder.php?action=save_form_settings",
+                                                         "G":  "Specifies the key/index column used to identify the target record in the submission table.",
+                                                         "H":  "Controls which record is updated/associated by form submission logic; wrong key can cause incorrect record updates.",
+                                                         "I":  "Stored in forms; used together with form_table and form_database."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  21,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Field Label (field_text)",
+                                                         "D":  "form_fields",
+                                                         "E":  "field_text",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Visible label displayed above/beside the input.",
+                                                         "H":  "Changes the label visitors see on the rendered form; also used as the field label in admin preview and some email/display contexts.",
+                                                         "I":  "form_fields.field_id identifies the field; form_name associates it with forms.form_name."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  22,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Field Variable / Input Name (field_name)",
+                                                         "D":  "form_fields",
+                                                         "E":  "field_name",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Machine-readable name submitted with the form value.",
+                                                         "H":  "Controls the HTML input name and how the submitted value is mapped to a database variable; changing it can alter save behavior and integrations.",
+                                                         "I":  "form_fields.form_name associates it to forms.form_name; the variable is mapped by api-contact-form.php to target record fields."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  23,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Field Type (field_type)",
+                                                         "D":  "form_fields",
+                                                         "E":  "field_type",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Defines the input control type such as text, email, phone, textarea, dropdown, checkbox, date, file, hidden, or custom HTML.",
+                                                         "H":  "Changes the actual frontend control, accepted value format, and rendering/validation behavior.",
+                                                         "I":  "Stored in form_fields; interpreted by api-contact-form.php renderer and synchronized to Brilliant Directories form_fields API."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  24,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Field Order (field_order)",
+                                                         "D":  "form_fields",
+                                                         "E":  "field_order",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Controls the sequence in which fields appear in the form.",
+                                                         "H":  "Reorders inputs in the public/account form and preview.",
+                                                         "I":  "Stored in form_fields; fields are loaded by form_name and ordered by field_order."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  25,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Field Required (field_required)",
+                                                         "D":  "form_fields",
+                                                         "E":  "field_required",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Marks the field as mandatory.",
+                                                         "H":  "Adds required validation and prevents submission when the visitor leaves the field empty; affects accessibility/error display.",
+                                                         "I":  "Stored in form_fields; renderer outputs required behavior and backend validates submitted values."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  26,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Field Placeholder (field_placeholder)",
+                                                         "D":  "form_fields",
+                                                         "E":  "field_placeholder",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Hint text displayed inside an empty input.",
+                                                         "H":  "Changes the in-field hint visible to visitors; does not replace the saved value.",
+                                                         "I":  "Stored in form_fields; used by frontend field renderer."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  27,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Field Help / Long Description (field_ldesc)",
+                                                         "D":  "form_fields",
+                                                         "E":  "field_ldesc",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Detailed helper text shown near the field; code maps the same help text into field_sdesc and field_ldesc on save.",
+                                                         "H":  "Changes explanatory text displayed near the input and can help visitors complete the field correctly.",
+                                                         "I":  "Stored in form_fields.field_ldesc and field_sdesc; associated with form through form_name."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  28,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Default Value (default_value)",
+                                                         "D":  "form_fields",
+                                                         "E":  "default_value",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Pre-populates the input with an initial value.",
+                                                         "H":  "Changes what visitors see in the field before typing; can affect submitted value if left unchanged.",
+                                                         "I":  "Stored in form_fields.default_value; belongs to a form_fields row."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  29,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Input CSS Class (input_class)",
+                                                         "D":  "form_fields",
+                                                         "E":  "input_class",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Sets CSS class(es) applied to the input control.",
+                                                         "H":  "Changes the styling and potentially JavaScript behavior of the input based on CSS selectors.",
+                                                         "I":  "Stored in form_fields.input_class; rendered into frontend input markup."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  30,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Input Container ID (input_div_id)",
+                                                         "D":  "form_fields",
+                                                         "E":  "input_div_id",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Sets the outer/input wrapper div ID for the field.",
+                                                         "H":  "Allows page CSS/JavaScript to target the field wrapper; can affect layout or conditional UI behavior.",
+                                                         "I":  "Stored in form_fields.input_div_id; display_div_id exists in schema but this save handler writes input_div_id."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  31,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Input View Enabled (field_input_view)",
+                                                         "D":  "form_fields",
+                                                         "E":  "field_input_view",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Controls whether the field is included in the form input view.",
+                                                         "H":  "When disabled, the input may be hidden/omitted from the visitor-facing form depending on renderer logic.",
+                                                         "I":  "Stored in form_fields.field_input_view; belongs to a form_fields row."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  32,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Input View Alternate Label (input_view_label)",
+                                                         "D":  "form_fields",
+                                                         "E":  "json_meta.input_view_label",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Overrides the field label used in input view.",
+                                                         "H":  "Changes the label displayed to the visitor without changing the base field_text label.",
+                                                         "I":  "Stored inside form_fields.json_meta JSON; field row is identified by field_id."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  33,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Display View Enabled (field_display_view)",
+                                                         "D":  "form_fields",
+                                                         "E":  "field_display_view",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Controls whether the field is shown in profile/detail display view.",
+                                                         "H":  "Changes whether submitted data appears in relevant member/post display views.",
+                                                         "I":  "Stored in form_fields.field_display_view; display renderer reads this flag."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  34,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Display View Alternate Label (display_view_label)",
+                                                         "D":  "form_fields",
+                                                         "E":  "json_meta.display_view_label",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Overrides the label used when showing the saved field value in display/profile view.",
+                                                         "H":  "Changes the label shown beside the value on the public profile or detail page.",
+                                                         "I":  "Stored inside form_fields.json_meta JSON; same field_id record."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  35,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Search / Lead Preview Enabled (field_search_view)",
+                                                         "D":  "form_fields",
+                                                         "E":  "field_search_view",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Controls whether the field is included in search/lead preview contexts.",
+                                                         "H":  "Can expose or hide the field in search results/lead preview UI where the feature uses this flag.",
+                                                         "I":  "Stored in form_fields.field_search_view; read by UI field mapping."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  36,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Email View Enabled (field_email_view)",
+                                                         "D":  "form_fields",
+                                                         "E":  "field_email_view",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Controls whether the field value is included in email output.",
+                                                         "H":  "Changes which submitted field values appear in notification emails.",
+                                                         "I":  "Stored in form_fields.field_email_view; email renderer uses the field\u0027s inclusion setting."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  37,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Email View Alternate Label (email_view_label)",
+                                                         "D":  "form_fields",
+                                                         "E":  "json_meta.email_view_label",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Overrides the label for the field in notification emails.",
+                                                         "H":  "Changes the field label shown in generated email notifications; does not change the input label.",
+                                                         "I":  "Stored in form_fields.json_meta JSON."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  38,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Grid / Table View Enabled (field_grid_view)",
+                                                         "D":  "form_fields",
+                                                         "E":  "field_grid_view",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Controls whether the field is included in admin grid/table output.",
+                                                         "H":  "Changes which field values are displayed in list/table views where configured.",
+                                                         "I":  "Stored in form_fields.field_grid_view; used by grid/list renderer."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  39,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Grid View Alternate Label (grid_view_label)",
+                                                         "D":  "form_fields",
+                                                         "E":  "json_meta.grid_view_label",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Overrides the column label for the field in grid/table view.",
+                                                         "H":  "Changes the heading displayed for the field in tabular admin/list output.",
+                                                         "I":  "Stored in form_fields.json_meta JSON."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  40,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Admin Only (field_input_view_admin_only)",
+                                                         "D":  "form_fields",
+                                                         "E":  "json_meta.admin_only / json_meta.field_input_view_admin_only",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Marks the input as admin-only rather than generally visible to visitors.",
+                                                         "H":  "Can hide the field from public visitors while keeping it available in admin-controlled workflows.",
+                                                         "I":  "Stored as flags inside form_fields.json_meta; interpreted by field parser/rendering logic."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  41,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Field Options (options)",
+                                                         "D":  "form_fields",
+                                                         "E":  "field_options",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Stores selectable options for dropdown, checkbox, and radio controls.",
+                                                         "H":  "Changes the available choices shown to visitors; affects the value submitted and downstream filtering/processing.",
+                                                         "I":  "Stored in form_fields.field_options as serialized option pairs/JSON; field is linked to its form by form_name."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  42,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Field Validation Enabled (validation.enabled)",
+                                                         "D":  "form_fields",
+                                                         "E":  "json_meta.field_validator_enabled",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Enables/disables custom validation rules for a field.",
+                                                         "H":  "Can block invalid form submissions and display validation feedback on the frontend.",
+                                                         "I":  "Stored in form_fields.json_meta JSON; validation rules are associated with the field_id."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  43,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Minimum Characters (validation.minChars)",
+                                                         "D":  "form_fields",
+                                                         "E":  "json_meta.field_validate.validators.stringLength.min",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Sets the minimum allowed character count.",
+                                                         "H":  "Rejects values shorter than the configured minimum and displays configured validation feedback.",
+                                                         "I":  "Stored in form_fields.json_meta JSON under field_validate.validators.stringLength."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  44,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Maximum Characters (validation.maxChars)",
+                                                         "D":  "form_fields",
+                                                         "E":  "json_meta.field_validate.validators.stringLength.max",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Sets the maximum allowed character count.",
+                                                         "H":  "Rejects values longer than the configured maximum and displays configured validation feedback.",
+                                                         "I":  "Stored in form_fields.json_meta JSON under field_validate.validators.stringLength."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  45,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Character Length Error Message (validation.charsError)",
+                                                         "D":  "form_fields",
+                                                         "E":  "json_meta.field_validate.validators.stringLength.message",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Custom message shown when minimum/maximum character validation fails.",
+                                                         "H":  "Changes the validation error text displayed beside the field.",
+                                                         "I":  "Stored in form_fields.json_meta JSON under stringLength.message."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  46,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Minimum Numeric Value (validation.minVal)",
+                                                         "D":  "form_fields",
+                                                         "E":  "json_meta.field_validate.validators.between.min",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Sets the minimum numeric value accepted by the field.",
+                                                         "H":  "Rejects numeric values below the configured minimum.",
+                                                         "I":  "Stored in form_fields.json_meta JSON under between.min."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  47,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Maximum Numeric Value (validation.maxVal)",
+                                                         "D":  "form_fields",
+                                                         "E":  "json_meta.field_validate.validators.between.max",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Sets the maximum numeric value accepted by the field.",
+                                                         "H":  "Rejects numeric values above the configured maximum.",
+                                                         "I":  "Stored in form_fields.json_meta JSON under between.max."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  48,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Numeric Range Error Message (validation.valError)",
+                                                         "D":  "form_fields",
+                                                         "E":  "json_meta.field_validate.validators.between.message",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Custom message shown when numeric range validation fails.",
+                                                         "H":  "Changes the validation error text shown to visitors.",
+                                                         "I":  "Stored in form_fields.json_meta JSON under between.message."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  49,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Regular Expression (validation.regex)",
+                                                         "D":  "form_fields",
+                                                         "E":  "json_meta.field_validate.validators.regexp.regexp",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Defines a regular-expression rule for custom input validation.",
+                                                         "H":  "Restricts accepted input format (for example, custom ID or code patterns) and can prevent invalid submissions.",
+                                                         "I":  "Stored in form_fields.json_meta JSON under regexp.regexp."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  50,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Field Editor / Gear Settings",
+                                                         "C":  "Regex Error Message (validation.regexError)",
+                                                         "D":  "form_fields",
+                                                         "E":  "json_meta.field_validate.validators.regexp.message",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}; POST formBuilder.php?action=delete_form_field (delete action)",
+                                                         "G":  "Custom message shown when regex validation fails.",
+                                                         "H":  "Changes the validation error text shown to visitors.",
+                                                         "I":  "Stored in form_fields.json_meta JSON under regexp.message."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  51,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Manager Actions",
+                                                         "C":  "Create Form (form_title + form_name)",
+                                                         "D":  "forms",
+                                                         "E":  "form_title, form_name",
+                                                         "F":  "POST formBuilder.php?action=create_form",
+                                                         "G":  "Creates a new form using a display title and normalized system name.",
+                                                         "H":  "Adds a new form entry in Form Manager and enables a new form editor route; form fields can then be added.",
+                                                         "I":  "forms.form_id is the primary identifier; form_fields.form_name associates child fields."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  52,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Manager Actions",
+                                                         "C":  "Delete Form",
+                                                         "D":  "forms",
+                                                         "E":  "form_id / form_name",
+                                                         "F":  "Form Manager delete handler in formBuilder.php (action branch)",
+                                                         "G":  "Deletes a selected form configuration.",
+                                                         "H":  "Removes the form from the manager; pages/widgets referencing its shortcode or form name may no longer render it.",
+                                                         "I":  "Form record in forms; related form_fields should be reviewed because deletion cascade is not established from schema."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  53,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Manager Actions",
+                                                         "C":  "Sync Form with Brilliant Directories",
+                                                         "D":  "forms",
+                                                         "E":  "form_id, form_name, short_code",
+                                                         "F":  "GET formBuilder.php?action=sync_bd_form\u0026form_name={form_name}; BD API form endpoints",
+                                                         "G":  "Fetches or synchronizes form configuration between local database and Brilliant Directories.",
+                                                         "H":  "Refreshes form configuration and status in admin; synchronized form definitions are used by account/public renderers.",
+                                                         "I":  "Maps local forms/form_fields to remote BD forms/form_fields using form identifiers and external field IDs."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  54,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Manager Actions",
+                                                         "C":  "Save Form Fields",
+                                                         "D":  "form_fields",
+                                                         "E":  "field_id and editable field columns",
+                                                         "F":  "POST formBuilder.php?action=save_form_fields\u0026form_name={form_name}",
+                                                         "G":  "Saves all configured fields for the selected form; inserts/updates local form_fields and syncs supported fields to BD.",
+                                                         "H":  "Persists field order, labels, types, visibility, options, and validation; affects rendered form and submission behavior.",
+                                                         "I":  "form_fields.form_name matches forms.form_name; BD sync may update the local field_id to the external assigned field ID."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  55,
+                                           "Cells":  {
+                                                         "A":  "Admin \u003e Form Manager / Form Builder",
+                                                         "B":  "Form Manager Actions",
+                                                         "C":  "Delete Single Field",
+                                                         "D":  "form_fields",
+                                                         "E":  "field_id",
+                                                         "F":  "POST formBuilder.php?action=delete_form_field",
+                                                         "G":  "Deletes one field from the selected form.",
+                                                         "H":  "Removes the field from editor preview and the live form after refresh; submitted data for that field is no longer collected.",
+                                                         "I":  "Deletes form_fields row by field_id and form_name; attempts BD field deletion for allowed forms."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  56,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "Publish? (post_status)",
+                                                         "D":  "data_posts",
+                                                         "E":  "post_status",
+                                                         "F":  "POST /api-contact-form.php (event submission handler); BD API data_posts/create or data_posts/update",
+                                                         "G":  "Controls whether the event is published or remains unpublished/draft.",
+                                                         "H":  "Published events can appear on the public events listing/profile; unpublished events are not publicly visible.",
+                                                         "I":  "Stored on data_posts row; data_posts.user_id links logically to users_data.user_id; data_id=8 and data_type=20 identify event content type."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  57,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "Event Title (post_title)",
+                                                         "D":  "data_posts",
+                                                         "E":  "post_title",
+                                                         "F":  "POST /api-contact-form.php; BD API data_posts/create/update",
+                                                         "G":  "The event name/title.",
+                                                         "H":  "Appears as the event card title and event detail heading; changing it updates the public event listing/detail.",
+                                                         "I":  "data_posts.post_id identifies the event; user_id associates it with the member; data_id/data_type classify the post."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  58,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "Event Category (post_category)",
+                                                         "D":  "data_posts",
+                                                         "E":  "post_category",
+                                                         "F":  "POST /api-contact-form.php; BD API data_posts/create/update",
+                                                         "G":  "Assigns the event to a category.",
+                                                         "H":  "Controls category labels and category-based event filtering/navigation where configured.",
+                                                         "I":  "Stored on data_posts; category value is a category label/string in this code path, not a confirmed FK to a separate event category table."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  59,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "Recurring Type (recurring_type)",
+                                                         "D":  "data_posts",
+                                                         "E":  "recurring_type",
+                                                         "F":  "POST /api-contact-form.php; BD API data_posts/create/update",
+                                                         "G":  "Defines whether the event repeats (none/daily/weekly/monthly options as supported).",
+                                                         "H":  "Can affect recurrence display and event schedule interpretation; stored numeric value determines repeat behavior.",
+                                                         "I":  "Stored in data_posts.recurring_type; event record keyed by post_id."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  60,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "Start Time (start_time)",
+                                                         "D":  "data_posts",
+                                                         "E":  "additional_fields JSON (start_time)",
+                                                         "F":  "POST /api-contact-form.php; BD API data_posts/create/update",
+                                                         "G":  "Time the event begins.",
+                                                         "H":  "Displayed in event details/listing where event time is rendered; changing it affects schedule information.",
+                                                         "I":  "Stored in additional_fields JSON in local mapping; sent as start_time to BD data_posts API."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  61,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "End Time (end_time)",
+                                                         "D":  "data_posts",
+                                                         "E":  "additional_fields JSON (end_time)",
+                                                         "F":  "POST /api-contact-form.php (event form submission)",
+                                                         "G":  "Time the event ends.",
+                                                         "H":  "Affects the time range shown to visitors; local SQL schema has no dedicated end_time column, so it is stored in additional_fields or handled by form metadata.",
+                                                         "I":  "No separate table; part of event post\u0027s additional_fields JSON when persisted."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  62,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "Start Date (post_start_date)",
+                                                         "D":  "data_posts",
+                                                         "E":  "post_start_date",
+                                                         "F":  "POST /api-contact-form.php; BD API data_posts/create (update path omits dates per source)",
+                                                         "G":  "Date on which the event starts.",
+                                                         "H":  "Controls event schedule and date-based ordering/visibility on event pages.",
+                                                         "I":  "Stored on data_posts; event row identified by post_id and linked to user_id/data_id/data_type."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  63,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "End Date (post_expire_date)",
+                                                         "D":  "data_posts",
+                                                         "E":  "post_expire_date",
+                                                         "F":  "POST /api-contact-form.php; BD API data_posts/create (update path omits dates per source)",
+                                                         "G":  "Date on which the event ends/expires.",
+                                                         "H":  "Affects event duration/expiry and date display; expired events may no longer appear in active event lists.",
+                                                         "I":  "Stored on data_posts.post_expire_date; no separate event table."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  64,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "Cost to Attend (post_promo)",
+                                                         "D":  "data_posts",
+                                                         "E":  "additional_fields JSON (post_promo); fallback data_posts.post_price",
+                                                         "F":  "POST /api-contact-form.php; BD API data_posts/create/update",
+                                                         "G":  "Cost or promotional price associated with attending the event.",
+                                                         "H":  "Shown in event detail/summary where cost is displayed; affects visitor expectations and conversion.",
+                                                         "I":  "Local source maps post_promo from additional_fields with post_price fallback; event row keyed by post_id."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  65,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "External Web Link (post_url)",
+                                                         "D":  "data_posts",
+                                                         "E":  "post_org_url or additional_fields JSON (post_url)",
+                                                         "F":  "POST /api-contact-form.php; BD API data_posts/create/update",
+                                                         "G":  "External URL for registration or more event information.",
+                                                         "H":  "Adds/changes the outbound link visitors can follow from the event page.",
+                                                         "I":  "Code prefers additional_fields.post_url and falls back to data_posts.post_org_url; no separate link table."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  66,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "Event Image (post_image / post_image_upload)",
+                                                         "D":  "data_posts",
+                                                         "E":  "post_image",
+                                                         "F":  "POST /api-contact-form.php (multipart event form); BD API data_posts/create/update",
+                                                         "G":  "Uploads or selects the main event image.",
+                                                         "H":  "Changes the image/thumbnail shown on event cards and event detail page.",
+                                                         "I":  "Image path is stored in data_posts.post_image; binary file is stored in upload storage, not a relational image table."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  67,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "Venue Name (post_venue)",
+                                                         "D":  "data_posts",
+                                                         "E":  "additional_fields JSON (post_venue)",
+                                                         "F":  "POST /api-contact-form.php; BD API data_posts/create/update",
+                                                         "G":  "Name of the event venue.",
+                                                         "H":  "Displayed in event detail location information; helps visitors identify the venue.",
+                                                         "I":  "Stored in additional_fields JSON locally and included as post_venue in BD API payload."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  68,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "Complete Address (post_location)",
+                                                         "D":  "data_posts",
+                                                         "E":  "post_location",
+                                                         "F":  "POST /api-contact-form.php; BD API data_posts/create/update",
+                                                         "G":  "Physical address/location of the event.",
+                                                         "H":  "Updates address text and map location shown on the event detail page.",
+                                                         "I":  "Stored in data_posts.post_location; lat/lon are stored on the same post row."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  69,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "Smart Tags (post_tags)",
+                                                         "D":  "data_posts",
+                                                         "E":  "post_tags",
+                                                         "F":  "POST /api-contact-form.php; BD API data_posts/create/update",
+                                                         "G":  "Comma-separated keywords associated with the event.",
+                                                         "H":  "Can affect keyword search/discovery and tag display where the event template supports tags.",
+                                                         "I":  "Stored in data_posts.post_tags; no tag junction table confirmed."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  70,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "Event Description (post_content)",
+                                                         "D":  "data_posts",
+                                                         "E":  "post_content",
+                                                         "F":  "POST /api-contact-form.php; BD API data_posts/create/update",
+                                                         "G":  "Detailed event description/content.",
+                                                         "H":  "Directly changes the event detail page body and information available to visitors.",
+                                                         "I":  "Stored in data_posts.post_content; same event row is keyed by post_id."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  71,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "Map Latitude (lat)",
+                                                         "D":  "data_posts",
+                                                         "E":  "lat",
+                                                         "F":  "POST /api-contact-form.php; BD API data_posts/create/update",
+                                                         "G":  "Latitude coordinate for the event location.",
+                                                         "H":  "Positions the event marker on map widgets and supports map/distance display.",
+                                                         "I":  "Stored on data_posts row alongside lon and post_location."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  72,
+                                           "Cells":  {
+                                                         "A":  "Account \u003e Events",
+                                                         "B":  "Add / Edit Event",
+                                                         "C":  "Map Longitude (lon)",
+                                                         "D":  "data_posts",
+                                                         "E":  "lon",
+                                                         "F":  "POST /api-contact-form.php; BD API data_posts/create/update",
+                                                         "G":  "Longitude coordinate for the event location.",
+                                                         "H":  "Positions the event marker on map widgets and supports map/distance display.",
+                                                         "I":  "Stored on data_posts row alongside lat and post_location."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  73,
+                                           "Cells":  {
+                                                         "A":  "Website / Account Forms",
+                                                         "B":  "Form Submission",
+                                                         "C":  "Form Name (form_name)",
+                                                         "D":  "forms / form_fields",
+                                                         "E":  "forms.form_name; form_fields.form_name",
+                                                         "F":  "POST /api-contact-form.php (form submission); GET formBuilder.php?form_name={form_name}",
+                                                         "G":  "Identifies which configured form is being submitted and determines the field configuration loaded by the handler.",
+                                                         "H":  "Selects the matching form fields and processing path; wrong name may route the submission to the wrong handler.",
+                                                         "I":  "Matches forms.form_name to form_fields.form_name; used to identify form configuration."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  74,
+                                           "Cells":  {
+                                                         "A":  "Website / Account Forms",
+                                                         "B":  "Form Submission",
+                                                         "C":  "Form ID (form_id)",
+                                                         "D":  "forms / form_fields",
+                                                         "E":  "forms.form_id; form_fields.field_id (field records)",
+                                                         "F":  "POST /api-contact-form.php (form submission)",
+                                                         "G":  "Identifies the form record associated with the submission.",
+                                                         "H":  "Allows the backend to load form settings and validate the form context.",
+                                                         "I":  "form_id identifies forms row; form_fields rows are associated by form_name, not a declared form_id FK."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  75,
+                                           "Cells":  {
+                                                         "A":  "Website / Account Forms",
+                                                         "B":  "Form Submission",
+                                                         "C":  "Submitted User ID (user_id)",
+                                                         "D":  "users_data",
+                                                         "E":  "user_id",
+                                                         "F":  "POST /api-contact-form.php (form submission)",
+                                                         "G":  "Identifies the member account associated with a member-owned form submission.",
+                                                         "H":  "Associates submitted changes with the correct member profile/event; can affect which account record is updated.",
+                                                         "I":  "References users_data.user_id; event records use data_posts.user_id."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  76,
+                                           "Cells":  {
+                                                         "A":  "Website / Account Forms",
+                                                         "B":  "Form Submission",
+                                                         "C":  "CSRF Token (csrf_token)",
+                                                         "D":  "—",
+                                                         "E":  "Session/security token; not stored as a business column",
+                                                         "F":  "POST /api-contact-form.php; POST formBuilder.php?action=save_form_fields / save_form_settings",
+                                                         "G":  "Validates that the request originated from an authorized form session.",
+                                                         "H":  "No visible content change; invalid token should block submission or settings mutation.",
+                                                         "I":  "Security/session validation only; no business-table relationship."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  77,
+                                           "Cells":  {
+                                                         "A":  "Website / Account Forms",
+                                                         "B":  "Form Submission",
+                                                         "C":  "Contact Form Submission (action=submit_contact_form)",
+                                                         "D":  "form_inquiries / leads / users_data (depends on form)",
+                                                         "E":  "form_inquiries.inquiry_*; leads.lead_*; or target users_data fields",
+                                                         "F":  "POST /api-contact-form.php",
+                                                         "G":  "Submits visitor/member form values to the configured handler.",
+                                                         "H":  "Creates/updates inquiry, lead, member, or feature data depending on form_name and field mapping.",
+                                                         "I":  "Dynamic fields are matched to form_fields.field_name; form type routes to the corresponding target table."
+                                                     }
+                                       },
+                                       {
+                                           "Row":  78,
+                                           "Cells":  {
+                                                         "A":  "Website / Account Forms",
+                                                         "B":  "Form Submission",
+                                                         "C":  "User Consent (user_consent)",
+                                                         "D":  "form_inquiries / leads",
+                                                         "E":  "user_consent",
+                                                         "F":  "POST /api-contact-form.php",
+                                                         "G":  "Captures consent text/acceptance submitted with a form.",
+                                                         "H":  "Records consent status for the submission; may affect privacy/compliance handling, not page layout.",
+                                                         "I":  "Stored on inquiry or lead record; associated with the submitted form context."
+                                                     }
+                                       }
+                                   ],
+    "API Endpoints":  [
+                          {
+                              "Row":  1,
+                              "Cells":  {
+                                            "A":  "HTTP Method",
+                                            "B":  "Endpoint / URL path",
+                                            "C":  "Purpose / action",
+                                            "D":  "DB table or external resource",
+                                            "E":  "Evidence / notes"
+                                        }
+                          },
+                          {
+                              "Row":  2,
+                              "Cells":  {
+                                            "A":  "GET",
+                                            "B":  "formBuilder.php?form_name={form_name}",
+                                            "C":  "Loads Form Builder editor and selected form metadata/fields.",
+                                            "D":  "forms; form_fields",
+                                            "E":  "Used by editor route and initial form data loading."
+                                        }
+                          },
+                          {
+                              "Row":  3,
+                              "Cells":  {
+                                            "A":  "POST",
+                                            "B":  "formBuilder.php?action=create_form",
+                                            "C":  "Creates a new form and synchronizes local/BD form metadata where supported.",
+                                            "D":  "forms; Brilliant Directories forms API",
+                                            "E":  "Form Manager create action."
+                                        }
+                          },
+                          {
+                              "Row":  4,
+                              "Cells":  {
+                                            "A":  "POST",
+                                            "B":  "formBuilder.php?action=save_form_settings",
+                                            "C":  "Saves form-level settings; stores success message in users_meta.",
+                                            "D":  "forms; users_meta; Brilliant Directories form API",
+                                            "E":  "Settings modal save action."
+                                        }
+                          },
+                          {
+                              "Row":  5,
+                              "Cells":  {
+                                            "A":  "POST",
+                                            "B":  "formBuilder.php?action=save_form_fields\u0026form_name={form_name}",
+                                            "C":  "Creates/updates configured fields and synchronizes supported fields to Brilliant Directories.",
+                                            "D":  "form_fields; Brilliant Directories form_fields API",
+                                            "E":  "Field editor save action."
+                                        }
+                          },
+                          {
+                              "Row":  6,
+                              "Cells":  {
+                                            "A":  "POST",
+                                            "B":  "formBuilder.php?action=delete_form_field",
+                                            "C":  "Deletes a field locally and attempts BD deletion for supported form names.",
+                                            "D":  "form_fields; Brilliant Directories form_fields API",
+                                            "E":  "Single field delete action."
+                                        }
+                          },
+                          {
+                              "Row":  7,
+                              "Cells":  {
+                                            "A":  "GET",
+                                            "B":  "formBuilder.php?action=sync_bd_form\u0026form_name={form_name}",
+                                            "C":  "Synchronizes or fetches the selected form from Brilliant Directories.",
+                                            "D":  "forms; form_fields; BD Forms API",
+                                            "E":  "Sync button uses this route."
+                                        }
+                          },
+                          {
+                              "Row":  8,
+                              "Cells":  {
+                                            "A":  "POST",
+                                            "B":  "/api-contact-form.php",
+                                            "C":  "Handles form submissions; form_name determines the form-specific processing branch.",
+                                            "D":  "form_fields; form_inquiries; leads; users_data; data_posts; users_portfolio_groups",
+                                            "E":  "Dynamic form submission endpoint; includes contact/about/resume/event/property/lead forms."
+                                        }
+                          },
+                          {
+                              "Row":  9,
+                              "Cells":  {
+                                            "A":  "POST",
+                                            "B":  "/account/events/add.php",
+                                            "C":  "Event create/edit page submits event form to API handler via form action.",
+                                            "D":  "data_posts; users_data",
+                                            "E":  "Event form wrapper uses this route; submission is routed through /api-contact-form.php in form integration."
+                                        }
+                          },
+                          {
+                              "Row":  10,
+                              "Cells":  {
+                                            "A":  "GET",
+                                            "B":  "/account/events/view.php",
+                                            "C":  "Loads member\u0027s event listing table and supports external_action=getresults listing response.",
+                                            "D":  "data_posts; users_data; users_photo; users_meta; subscription_types",
+                                            "E":  "Event management list and result refresh."
+                                        }
+                          },
+                          {
+                              "Row":  11,
+                              "Cells":  {
+                                            "A":  "GET",
+                                            "B":  "/account/events/view.php?action=delete\u0026post_id={post_id}",
+                                            "C":  "Deletes the selected event post after ownership/context checks.",
+                                            "D":  "data_posts",
+                                            "E":  "Delete action for member event records."
+                                        }
+                          },
+                          {
+                              "Row":  12,
+                              "Cells":  {
+                                            "A":  "GET",
+                                            "B":  "/account/events/view.php?external_action=getresults\u0026header_type=json\u0026dataId=8\u0026dataType=20",
+                                            "C":  "Returns event listing rows for the account data table.",
+                                            "D":  "data_posts; users_data",
+                                            "E":  "AJAX data table result endpoint."
+                                        }
+                          },
+                          {
+                              "Row":  13,
+                              "Cells":  {
+                                            "A":  "POST",
+                                            "B":  "Brilliant Directories API: /api/v2/form/update",
+                                            "C":  "Updates remote form metadata.",
+                                            "D":  "Remote Brilliant Directories forms",
+                                            "E":  "Called by form sync helper."
+                                        }
+                          },
+                          {
+                              "Row":  14,
+                              "Cells":  {
+                                            "A":  "POST",
+                                            "B":  "Brilliant Directories API: /api/v2/form_fields/create",
+                                            "C":  "Creates remote form field definition.",
+                                            "D":  "Remote Brilliant Directories form_fields",
+                                            "E":  "Called by field sync helper."
+                                        }
+                          },
+                          {
+                              "Row":  15,
+                              "Cells":  {
+                                            "A":  "POST",
+                                            "B":  "Brilliant Directories API: /api/v2/form_fields/update",
+                                            "C":  "Updates remote form field definition.",
+                                            "D":  "Remote Brilliant Directories form_fields",
+                                            "E":  "Called by field sync helper."
+                                        }
+                          },
+                          {
+                              "Row":  16,
+                              "Cells":  {
+                                            "A":  "DELETE",
+                                            "B":  "Brilliant Directories API: /api/v2/form_fields/delete",
+                                            "C":  "Deletes remote form field definition.",
+                                            "D":  "Remote Brilliant Directories form_fields",
+                                            "E":  "Called by field deletion helper."
+                                        }
+                          },
+                          {
+                              "Row":  17,
+                              "Cells":  {
+                                            "A":  "POST/PUT",
+                                            "B":  "Brilliant Directories API: /api/v2/data_posts/create and /api/v2/data_posts/update",
+                                            "C":  "Creates or updates event post content remotely.",
+                                            "D":  "Remote Brilliant Directories data_posts",
+                                            "E":  "Event synchronization branch in api-contact-form.php."
+                                        }
+                          }
+                      ],
+    "DB Relationships":  [
+                             {
+                                 "Row":  1,
+                                 "Cells":  {
+                                               "A":  "Table",
+                                               "B":  "Key / column",
+                                               "C":  "Relationship type",
+                                               "D":  "How it is used",
+                                               "E":  "Relationship / verification notes"
+                                           }
+                             },
+                             {
+                                 "Row":  2,
+                                 "Cells":  {
+                                               "A":  "forms",
+                                               "B":  "form_id",
+                                               "C":  "Primary key",
+                                               "D":  "Identifies one form configuration and is used by Form Builder settings save/load.",
+                                               "E":  "form_fields are grouped using form_name in this implementation; users_meta form settings use database=\u0027forms\u0027, database_id=form_id."
+                                           }
+                             },
+                             {
+                                 "Row":  3,
+                                 "Cells":  {
+                                               "A":  "forms",
+                                               "B":  "form_name",
+                                               "C":  "Application-level relation",
+                                               "D":  "Stable form system name used to load form configuration.",
+                                               "E":  "Matches form_fields.form_name; used by api-contact-form.php to select submission handler."
+                                           }
+                             },
+                             {
+                                 "Row":  4,
+                                 "Cells":  {
+                                               "A":  "form_fields",
+                                               "B":  "field_id",
+                                               "C":  "Primary key",
+                                               "D":  "Identifies a configurable field definition.",
+                                               "E":  "Each field belongs to a form through form_fields.form_name; field_id is used for update/delete and BD field sync."
+                                           }
+                             },
+                             {
+                                 "Row":  5,
+                                 "Cells":  {
+                                               "A":  "form_fields",
+                                               "B":  "form_name",
+                                               "C":  "Application-level relation",
+                                               "D":  "Groups all configured fields for a particular form.",
+                                               "E":  "Matches forms.form_name; renderer loads fields by form_name and orders them by field_order."
+                                           }
+                             },
+                             {
+                                 "Row":  6,
+                                 "Cells":  {
+                                               "A":  "users_meta",
+                                               "B":  "database / database_id / key",
+                                               "C":  "Polymorphic relation",
+                                               "D":  "Stores form_success_message for a form.",
+                                               "E":  "database=\u0027forms\u0027, database_id= forms.form_id, key=\u0027form_success_message\u0027; no direct FK constraint declared."
+                                           }
+                             },
+                             {
+                                 "Row":  7,
+                                 "Cells":  {
+                                               "A":  "data_posts",
+                                               "B":  "post_id",
+                                               "C":  "Primary key",
+                                               "D":  "Identifies one event listing.",
+                                               "E":  "data_posts.user_id links to users_data.user_id; data_id=8 and data_type=20 classify event content."
+                                           }
+                             },
+                             {
+                                 "Row":  8,
+                                 "Cells":  {
+                                               "A":  "data_posts",
+                                               "B":  "user_id",
+                                               "C":  "Member ownership relation",
+                                               "D":  "Associates an event with the member who created it.",
+                                               "E":  "Logical relationship to users_data.user_id; ownership check controls event editing/deletion."
+                                           }
+                             },
+                             {
+                                 "Row":  9,
+                                 "Cells":  {
+                                               "A":  "data_posts",
+                                               "B":  "additional_fields",
+                                               "C":  "JSON/application relation",
+                                               "D":  "Stores event properties without dedicated SQL columns, including start_time, post_promo and post_venue as used by code.",
+                                               "E":  "Read/write via JSON decode/encode on the same data_posts row; not a separate table."
+                                           }
+                             },
+                             {
+                                 "Row":  10,
+                                 "Cells":  {
+                                               "A":  "data_posts",
+                                               "B":  "data_id / data_type",
+                                               "C":  "Content-type relation",
+                                               "D":  "Identifies the data category/type for event records.",
+                                               "E":  "Event form posts data_id=8 and data_type=20; values are used to filter event listings and remote BD API payload."
+                                           }
+                             },
+                             {
+                                 "Row":  11,
+                                 "Cells":  {
+                                               "A":  "form_inquiries",
+                                               "B":  "inquiry_id",
+                                               "C":  "Primary key",
+                                               "D":  "Stores contact form inquiry records.",
+                                               "E":  "inquiry_user_id can associate inquiry with users_data.user_id; inquiry_form stores the form name/context."
+                                           }
+                             },
+                             {
+                                 "Row":  12,
+                                 "Cells":  {
+                                               "A":  "leads",
+                                               "B":  "lead_id",
+                                               "C":  "Primary key",
+                                               "D":  "Stores lead submissions from Get Matched/lead forms.",
+                                               "E":  "Lead rows include category/location/form source fields; exact foreign-key constraints are not declared in the inspected SQL."
+                                           }
+                             },
+                             {
+                                 "Row":  13,
+                                 "Cells":  {
+                                               "A":  "users_portfolio_groups",
+                                               "B":  "group_id",
+                                               "C":  "Primary key",
+                                               "D":  "Stores property/listing group records created by property form.",
+                                               "E":  "users_portfolio rows can be associated by group_id; owner user_id links logically to users_data.user_id."
+                                           }
+                             },
+                             {
+                                 "Row":  14,
+                                 "Cells":  {
+                                               "A":  "Brilliant Directories remote forms",
+                                               "B":  "remote form/field IDs",
+                                               "C":  "External mapping",
+                                               "D":  "Keeps local form/field configuration synchronized with BD form APIs.",
+                                               "E":  "The local source calls BD form and form_fields endpoints; remote IDs may be mapped back to local form/field records."
+                                           }
+                             }
+                         ],
+    "Analysis Notes":  [
+                           {
+                               "Row":  1,
+                               "Cells":  {
+                                             "A":  "Topic",
+                                             "B":  "Details"
+                                         }
+                           },
+                           {
+                               "Row":  2,
+                               "Cells":  {
+                                             "A":  "Project analyzed",
+                                             "B":  "CloneBD-Site-58413 ZIP uploaded in this conversation; source files examined include formBuilder.php, api-contact-form.php, account/events/add.php, account/events/view.php, and SQL schema."
+                                         }
+                           },
+                           {
+                               "Row":  3,
+                               "Cells":  {
+                                             "A":  "Existing workbook excluded",
+                                             "B":  "BD Work Report - Lavanya(1).xlsx was read to identify existing field entries. Exact same Admin Page + Tab + Field triplets were excluded from this additional workbook."
+                                         }
+                           },
+                           {
+                               "Row":  4,
+                               "Cells":  {
+                                             "A":  "New coverage",
+                                             "B":  "Form Manager/Form Builder form settings, field editor properties and validation settings, form submission metadata, and Account \u003e Events fields."
+                                         }
+                           },
+                           {
+                               "Row":  5,
+                               "Cells":  {
+                                             "A":  "Database mapping caution",
+                                             "B":  "Some event values such as start_time, post_promo, post_venue and post_url are handled through additional_fields JSON or fallback columns; they do not all have dedicated columns in data_posts."
+                                         }
+                           },
+                           {
+                               "Row":  6,
+                               "Cells":  {
+                                             "A":  "API caution",
+                                             "B":  "Project-relative PHP routes are listed as paths; production host is not hardcoded because local/production environment configuration may differ."
+                                         }
+                           },
+                           {
+                               "Row":  7,
+                               "Cells":  {
+                                             "A":  "Relationship caution",
+                                             "B":  "Where the SQL schema does not declare a foreign key, the workbook describes the relationship as application-level/logical based on source queries and data mapping."
+                                         }
+                           },
+                           {
+                               "Row":  8,
+                               "Cells":  {
+                                             "A":  "Unverified / not assumed",
+                                             "B":  "Controls without a confirmed persistence path are not presented as DB-backed fields. Field validation details are stored in form_fields.json_meta JSON."
+                                         }
+                           }
+                       ]
+}

@@ -1,0 +1,2508 @@
+[
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "listing_type"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "profession_id"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "first_name"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "last_name"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "email"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "phone_number"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "company"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "position"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "search_description"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "address1"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "address2"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "city"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "state_ln"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "zip_code"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "website"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "blog"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "facebook"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "twitter"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "linkedin"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "youtube"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "instagram"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id is the member key; profession_id references list_professions.profession_id (query observed).",
+        "field": "pinterest"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id identifies the member; users_meta.database='users_data', database_id=user_id, key stores metadata fields.",
+        "field": "booking_link"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id identifies the member; users_meta.database='users_data', database_id=user_id, key stores metadata fields.",
+        "field": "whatsapp"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id identifies the member; users_meta.database='users_data', database_id=user_id, key stores metadata fields.",
+        "field": "tiktok"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Contact",
+        "tab": "users_data.user_id identifies the member; users_meta.database='users_data', database_id=user_id, key stores metadata fields.",
+        "field": "snapchat"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > About",
+        "tab": "users_data.user_id identifies the member.",
+        "field": "about_me"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Resume",
+        "tab": "users_data.user_id identifies member. Selected categories are related through rel_services\/list_services; exact join keys should be confirmed against schema.",
+        "field": "quote"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Resume",
+        "tab": "users_data.user_id identifies member. Selected categories are related through rel_services\/list_services; exact join keys should be confirmed against schema.",
+        "field": "experience"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Resume",
+        "tab": "users_data.user_id identifies member. Selected categories are related through rel_services\/list_services; exact join keys should be confirmed against schema.",
+        "field": "rep_matters"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Resume",
+        "tab": "users_data.user_id identifies member. Selected categories are related through rel_services\/list_services; exact join keys should be confirmed against schema.",
+        "field": "affiliation"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Resume",
+        "tab": "users_data.user_id identifies member. Selected categories are related through rel_services\/list_services; exact join keys should be confirmed against schema.",
+        "field": "credentials"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Resume",
+        "tab": "users_data.user_id identifies member. Selected categories are related through rel_services\/list_services; exact join keys should be confirmed against schema.",
+        "field": "awards"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Resume",
+        "tab": "users_data.user_id identifies member. Selected categories are related through rel_services\/list_services; exact join keys should be confirmed against schema.",
+        "field": "cv_file"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Profile",
+        "tab": "users_photo.user_id relates image to users_data.user_id; type distinguishes photo\/logo where shown.",
+        "field": "profile-img-upload-input"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Profile",
+        "tab": "users_photo.user_id relates image to users_data.user_id; type distinguishes photo\/logo where shown.",
+        "field": "logo-img-upload-input"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Profile",
+        "tab": "users_photo.user_id relates image to users_data.user_id; type distinguishes photo\/logo where shown.",
+        "field": "cover-img-upload-input"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Locations",
+        "tab": "service_areas.user_id links to users_data.user_id; area_id identifies an individual service-area row.",
+        "field": "country_sn"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Locations",
+        "tab": "service_areas.user_id links to users_data.user_id; area_id identifies an individual service-area row.",
+        "field": "state_sn"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Locations",
+        "tab": "service_areas.user_id links to users_data.user_id; area_id identifies an individual service-area row.",
+        "field": "county_sn"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Locations",
+        "tab": "service_areas.user_id links to users_data.user_id; area_id identifies an individual service-area row.",
+        "field": "city"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Locations",
+        "tab": "service_areas.user_id links to users_data.user_id; area_id identifies an individual service-area row.",
+        "field": "zip_code"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Locations",
+        "tab": "service_areas.user_id links to users_data.user_id; area_id identifies an individual service-area row.",
+        "field": "address"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Locations",
+        "tab": "service_areas.user_id links to users_data.user_id; area_id identifies an individual service-area row.",
+        "field": "lat"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Locations",
+        "tab": "service_areas.user_id links to users_data.user_id; area_id identifies an individual service-area row.",
+        "field": "lon"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Account > Locations",
+        "tab": "service_areas.user_id links to users_data.user_id; area_id identifies an individual service-area row.",
+        "field": "location_type"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Search Results",
+        "tab": "Search reads member\/category\/location data; exact SQL joins are not established by these UI fields alone.",
+        "field": "q"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Search Results",
+        "tab": "Search reads member\/category\/location data; exact SQL joins are not established by these UI fields alone.",
+        "field": "category"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Search Results",
+        "tab": "Search reads member\/category\/location data; exact SQL joins are not established by these UI fields alone.",
+        "field": "radius"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Search Results",
+        "tab": "Search reads member\/category\/location data; exact SQL joins are not established by these UI fields alone.",
+        "field": "location_value"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Search Results",
+        "tab": "Search reads member\/category\/location data; exact SQL joins are not established by these UI fields alone.",
+        "field": "view"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Search Results",
+        "tab": "Search reads member\/category\/location data; exact SQL joins are not established by these UI fields alone.",
+        "field": "sort"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Login",
+        "tab": "users_data.email is queried; password is verified by login handler. Password storage\/hash column should be verified in DB schema.",
+        "field": "email"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Login",
+        "tab": "users_data.email is queried; password is verified by login handler. Password storage\/hash column should be verified in DB schema.",
+        "field": "password"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "post_type_name"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin >Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "data_name"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "h1"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "search_results_h1"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "h2"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "search_results_h2"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "profile_tab_title"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "profile_tab"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "profile_tab_order"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "profile_display_order"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "search_results_per_page"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "per_page"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "sidebar_to_use"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin >Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "category_sidebar"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "sidebar_search_module"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "order_results_by"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "category_order_by"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin >Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "enable_map"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "display_map_location"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "distance_search"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "always_on"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "protect_search_results"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "members_only_access"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "enable_global_search_results_post_setting"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "enable_global_search"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "webhook_run_status"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "trigger_webhook_frequency"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "sidebar_position_mobile"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "sidebar_mobile_position"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "enable_search_results_map"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "display_google_map_option"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "keyword_search_filter"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "category_ignore_search_priority"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "post_type_cache_system"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "enableLazyLoad"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "enable_lazy_load"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "profile_header"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "profile_loop_code"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "profile_results_layout"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "profile_footer"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin >Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "category_header"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin >Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "search_results_div"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "search_loop_code"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "search_results"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "search_footer_code"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "Settings belong to the Member Listings post type. data_categories.data_id is used for post type and data_posts.data_id groups related posts; individual JSON key to DB column mapping is not universally one-to-one.",
+        "field": "category_footer"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin > Edit Post Types",
+        "tab": "data_categories.data_id groups data_posts.data_id; users_meta may store extra fields with database='data_categories', database_id=data_id.",
+        "field": "data_name"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "Admin >Edit  Post Types",
+        "tab": "data_categories.data_id groups data_posts.data_id; users_meta may store extra fields with database='data_categories', database_id=data_id.",
+        "field": "data_filename"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "",
+        "tab": "data_categories.data_id groups data_posts.data_id; users_meta may store extra fields with database='data_categories', database_id=data_id.",
+        "field": "form_name"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "",
+        "tab": "data_categories.data_id groups data_posts.data_id; users_meta may store extra fields with database='data_categories', database_id=data_id.",
+        "field": "data_active"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Field Inventory",
+        "page": "",
+        "tab": "data_categories.data_id groups data_posts.data_id; users_meta may store extra fields with database='data_categories', database_id=data_id.",
+        "field": "data_id"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "DB Relationships",
+        "page": "users_data",
+        "tab": "Member\/account core record",
+        "field": "user_id"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "DB Relationships",
+        "page": "users_meta",
+        "tab": "Key\/value metadata",
+        "field": "meta_id"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "DB Relationships",
+        "page": "users_photo",
+        "tab": "Member images",
+        "field": "photo_id"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "DB Relationships",
+        "page": "service_areas",
+        "tab": "Additional member service locations",
+        "field": "area_id"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "DB Relationships",
+        "page": "list_professions",
+        "tab": "Profession\/category lookup",
+        "field": "profession_id"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "DB Relationships",
+        "page": "list_services",
+        "tab": "Service\/category lookup",
+        "field": "service_id (verify schema)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "DB Relationships",
+        "page": "rel_services",
+        "tab": "Member-to-service relationship",
+        "field": "Not confirmed from supplied code alone"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "DB Relationships",
+        "page": "data_categories",
+        "tab": "Post type\/category definitions",
+        "field": "data_id"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "DB Relationships",
+        "page": "data_posts",
+        "tab": "Posts\/listings",
+        "field": "post_id"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "DB Relationships",
+        "page": "users_portfolio",
+        "tab": "Member portfolio images",
+        "field": "photo_id (as used in query; verify schema)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "DB Relationships",
+        "page": "subscription_types",
+        "tab": "Membership plan lookup",
+        "field": "subscription_id"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Admin > Member Categories",
+        "tab": "list_professions.profession_id is used by users_data.profession_id; member counts are calculated from users_data.",
+        "field": "category name \/ list[id]"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Admin > Member Categories",
+        "tab": "Belongs to list_professions row identified by profession_id; no separate relation inferred.",
+        "field": "category slug \/ filename[id]"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Admin > Member Categories",
+        "tab": "Used by API query ORDER BY list_professions.sort_order, then name.",
+        "field": "sort order \/ sort_order[id]"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Admin > Member Categories",
+        "tab": "list_services is combined with rel_services to associate services with parent professions; members may relate through users_data \/ relation logic.",
+        "field": "service name \/ list[id]"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Admin > Member Categories",
+        "tab": "Stored on list_services; parent association is represented through rel_services.",
+        "field": "service slug \/ filename[id]"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Admin > Member Categories",
+        "tab": "list_services rows are associated to parent categories via rel_services.",
+        "field": "service sort order \/ sort_order[id]"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Admin > Member Categories",
+        "tab": "No definitive foreign-key relation proven from source; category ID identifies the edited row.",
+        "field": "lead price \/ lead_price[id]"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Admin > Member Categories",
+        "tab": "Exact table\/column relation needs schema verification.",
+        "field": "keywords \/ keywords[id]"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Admin > Member Categories",
+        "tab": "Exact table\/column relation needs schema verification.",
+        "field": "image \/ image[id]"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Admin > Member Categories",
+        "tab": "rel_services connects profession and service records; exact key names should be checked against the live\/local DB schema.",
+        "field": "parent category \/ parent_filter"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Admin > Member Categories",
+        "tab": "Request\/UI control only; not itself a database column.",
+        "field": "bulk_action"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Admin > Member Categories",
+        "tab": "Request\/UI control only; no table relation.",
+        "field": "keyword_search"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Admin > Member Categories",
+        "tab": "Request\/UI control only; no table relation.",
+        "field": "top_table_sorting"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Admin > Member Categories",
+        "tab": "Uses category hierarchy data; no independent database column.",
+        "field": "parent_filter"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Admin > Edit Post Types",
+        "tab": "Primary identifier for data_categories configuration; linked metadata can use database='data_categories' and database_id=data_id.",
+        "field": "data_id"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Admin > Edit Post Types",
+        "tab": "Stored on data_categories configuration row; affects post-type rendering.",
+        "field": "profile_per_page"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "API \/ Category Sync",
+        "tab": "Sync process spans list_professions, list_services, rel_services and users_data.",
+        "field": "sync"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "API \/ Category Sync",
+        "tab": "Used with the supplied category ID; actual target table depends on level.",
+        "field": "level"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "API \/ Category Sync",
+        "tab": "Targets category IDs in list_professions\/list_services and related rel_services mappings according to level.",
+        "field": "id \/ ids"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Member Search API",
+        "tab": "Reads member records from users_data fallback; category relation may use profession_id and category\/service tables.",
+        "field": "keyword"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Member Categories",
+        "page": "Member Search API",
+        "tab": "Request parameter only; results sourced from live BD API or users_data.",
+        "field": "limit"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "No database relation; client-side UI control.",
+        "field": "Search Website (topGlobalSearch)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Filters the returned email_templates collection; no separate table.",
+        "field": "Filter By Keyword (filterKeywordInput)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "category_id is interpreted through the category ID\/name mapping in api-email-templates.php; no category lookup table is used by this code.",
+        "field": "Category Filter (category_filter)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Primary key of email_templates; bd_email_id stores the corresponding Brilliant Directories template ID when synchronized.",
+        "field": "Template ID (email_id)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored in email_templates; used for duplicate-name checking and BD lookup by email_name.",
+        "field": "Template Name (email_name)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored with email_body in email_templates; used by send actions. No separate subject relation table.",
+        "field": "Email Subject Line (email_subject)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored as longtext in email_templates; rendered by send functions and copied into email_outbox.html\/text when dispatched.",
+        "field": "Email Body \/ Rich Editor (email_body)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored in email_templates; category name is derived by getEmailCategoryName()\/getEmailCategoryId() in code, not joined to a category table.",
+        "field": "Template Category (category_id)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored in email_templates; signature content is loaded by applyEmailSignature() from the configured signature source\/settings. No email_signatures table was found in the supplied SQL dump.",
+        "field": "Include Signature (signature)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored in email_templates; interpreted by sendTestEmailApi()\/sendCampaignEmailApi(); logo asset is a static image, not a relational table.",
+        "field": "Include Default Logo \/ Template Wrapper (notemplate)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored in email_templates; no separate unsubscribe table relation is implemented in the inspected code.",
+        "field": "Include Unsubscribe Link (unsubscribe_link)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored in email_templates; also inferred from email_type='custom'. No separate table.",
+        "field": "Custom Template Flag (is_custom)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored in email_templates; category_id is also used for list grouping. No separate type lookup table.",
+        "field": "Email Type (email_type)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored in email_templates; outgoing campaign sender may instead be supplied as from_email\/from_name to the send endpoint.",
+        "field": "Email From Address (email_from)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Belongs to email_templates row; no separate relation.",
+        "field": "Created Date (date_created)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored in email_templates; no trigger relation table or local event binding confirmed.",
+        "field": "Trigger Description (triggers)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored in email_templates; no local foreign-key relation identified.",
+        "field": "Website ID \/ Website Scope (website)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored in email_templates; no relation identified.",
+        "field": "Priority (priority)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored in email_templates; no separate relation.",
+        "field": "Content Type (content_type)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Timestamp column on email_templates; automatically maintained by database.",
+        "field": "Revision Timestamp (revision_timestamp)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Same email_templates row: email_id is local primary key; bd_email_id stores external BD ID. No separate mapping table.",
+        "field": "Brilliant Directories Template ID (bd_email_id)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Reads source email_templates row and inserts another email_templates row; no separate clone table.",
+        "field": "Clone Template (id)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Deletes email_templates row by email_id; may call BD email_templates\/delete using bd_email_id. No cascade relation confirmed.",
+        "field": "Delete Template (id \/ email_id)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Matches records by email_id \/ bd_email_id logic and stores external ID in bd_email_id; no separate mapping table.",
+        "field": "Sync Templates"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "References email_templates.email_id; send process reads the selected template row.",
+        "field": "Select Template (email_id)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "No direct relation to users_data is required; code optionally looks up users_data.email to populate member placeholders. Logged in email_outbox.to_email.",
+        "field": "Test Recipient Email (recipient)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored in email_outbox.from_name for logged campaign dispatch; not a member-table field.",
+        "field": "From Name (from_name \/ name_from UI control)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored in email_outbox.from_email; separate from email_templates.email_from template metadata.",
+        "field": "From Email (from_email \/ email_from UI control)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "One email_outbox row is created per recipient. No foreign key to users_data; email may optionally match users_data.email for placeholder data.",
+        "field": "Recipients (email_recipients \/ recipients)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "No database relation confirmed; UI control only in the current implementation.",
+        "field": "CC Recipients (email_cc)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "No database relation confirmed; UI control only in the current implementation.",
+        "field": "BCC Recipients (email_bcc)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored in email_outbox.subject; source template remains email_templates.email_subject unless separately saved through save_template.",
+        "field": "Compose Subject (subject \/ email_subject)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Stored compressed in email_outbox.html and email_outbox.text; base content is email_templates.email_body.",
+        "field": "Compose Body (email_body)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Reads selected template's email_templates.signature unless an explicit compose value overrides it; signature content source is resolved by applyEmailSignature().",
+        "field": "Include Signature (email_signature \/ signature)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "No database relation confirmed.",
+        "field": "Send Individually (send_individually)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "No direct FK; backend optionally matches the address to users_data.email and records dispatch in email_outbox where applicable.",
+        "field": "Test Email Recipient Input (testEmailRecipientInput)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Values are sourced from website settings, users_data, list_professions, subscription_types, and leads; final rendered message is written to email_outbox.",
+        "field": "Dynamic Email Variables"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "Email template",
+        "page": "",
+        "tab": "Derived from email_templates.category_id, is_custom and email_type; no separate tab table.",
+        "field": "Premade \/ Custom Tabs"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms row selected by form_id; form_name identifies the form configuration.",
+        "field": "Form Title (setting_form_title)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; used by form rendering\/submission configuration.",
+        "field": "Form Action Type (setting_form_action_type)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Application-level relation: users_meta.database='forms' and database_id maps to forms.form_id; key identifies the setting.",
+        "field": "Success Message (setting_form_success_message)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; email_template selects the user notification template.",
+        "field": "Email User On (setting_form_email_on)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; logically references an email template identifier\/name; no enforced FK shown in schema.",
+        "field": "User Email Template (setting_email_template)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; recipient address is configured by form_email_recipient.",
+        "field": "Admin Email On (setting_email_admin)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; logical reference to email template identifier\/name, no FK constraint confirmed.",
+        "field": "Admin Email Template (setting_email_template_admin)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; used with email_admin and email_template_admin.",
+        "field": "Admin Notification Recipients (setting_form_email_recipient)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "forms.form_name is matched to form_fields.form_name; also used to choose form ID mappings and BD sync target.",
+        "field": "Form System Name (setting_form_name)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; layout is consumed by form renderer.",
+        "field": "Form Layout (setting_form_layout)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "No direct relational column identified in forms schema; per-field placeholders are stored in form_fields.field_placeholder.",
+        "field": "Field Placeholder Default (setting_field_placeholder)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; consumed by the form HTML renderer.",
+        "field": "Form CSS Class (setting_form_class)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; referenced by frontend markup\/JS selectors.",
+        "field": "Form Element ID (setting_form_element_id)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; referenced by page\/widget content as a string; no direct FK.",
+        "field": "Form Shortcode (setting_short_code)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms and applied by form rendering; no separate style table.",
+        "field": "Form Inline Style (setting_form_style)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; interpreted with form_action and form_target.",
+        "field": "Form URL (setting_form_url)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; used alongside form_action_type.",
+        "field": "Form Action Container (setting_form_action_div)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; form_database and table_index describe the target data store\/key.",
+        "field": "Submission Table (setting_form_table)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; used together with form_table and form_database.",
+        "field": "Submission Table Index (setting_table_index)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "form_fields.field_id identifies the field; form_name associates it with forms.form_name.",
+        "field": "Field Label (field_text)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "form_fields.form_name associates it to forms.form_name; the variable is mapped by api-contact-form.php to target record fields.",
+        "field": "Field Variable \/ Input Name (field_name)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields; interpreted by api-contact-form.php renderer and synchronized to Brilliant Directories form_fields API.",
+        "field": "Field Type (field_type)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields; fields are loaded by form_name and ordered by field_order.",
+        "field": "Field Order (field_order)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields; renderer outputs required behavior and backend validates submitted values.",
+        "field": "Field Required (field_required)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields; used by frontend field renderer.",
+        "field": "Field Placeholder (field_placeholder)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.field_ldesc and field_sdesc; associated with form through form_name.",
+        "field": "Field Help \/ Long Description (field_ldesc)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.default_value; belongs to a form_fields row.",
+        "field": "Default Value (default_value)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.input_class; rendered into frontend input markup.",
+        "field": "Input CSS Class (input_class)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.input_div_id; display_div_id exists in schema but this save handler writes input_div_id.",
+        "field": "Input Container ID (input_div_id)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.field_input_view; belongs to a form_fields row.",
+        "field": "Input View Enabled (field_input_view)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored inside form_fields.json_meta JSON; field row is identified by field_id.",
+        "field": "Input View Alternate Label (input_view_label)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.field_display_view; display renderer reads this flag.",
+        "field": "Display View Enabled (field_display_view)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored inside form_fields.json_meta JSON; same field_id record.",
+        "field": "Display View Alternate Label (display_view_label)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.field_search_view; read by UI field mapping.",
+        "field": "Search \/ Lead Preview Enabled (field_search_view)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.field_email_view; email renderer uses the field's inclusion setting.",
+        "field": "Email View Enabled (field_email_view)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON.",
+        "field": "Email View Alternate Label (email_view_label)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.field_grid_view; used by grid\/list renderer.",
+        "field": "Grid \/ Table View Enabled (field_grid_view)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON.",
+        "field": "Grid View Alternate Label (grid_view_label)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored as flags inside form_fields.json_meta; interpreted by field parser\/rendering logic.",
+        "field": "Admin Only (field_input_view_admin_only)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.field_options as serialized option pairs\/JSON; field is linked to its form by form_name.",
+        "field": "Field Options (options)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON; validation rules are associated with the field_id.",
+        "field": "Field Validation Enabled (validation.enabled)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON under field_validate.validators.stringLength.",
+        "field": "Minimum Characters (validation.minChars)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON under field_validate.validators.stringLength.",
+        "field": "Maximum Characters (validation.maxChars)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON under stringLength.message.",
+        "field": "Character Length Error Message (validation.charsError)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON under between.min.",
+        "field": "Minimum Numeric Value (validation.minVal)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON under between.max.",
+        "field": "Maximum Numeric Value (validation.maxVal)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON under between.message.",
+        "field": "Numeric Range Error Message (validation.valError)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON under regexp.regexp.",
+        "field": "Regular Expression (validation.regex)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON under regexp.message.",
+        "field": "Regex Error Message (validation.regexError)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "forms.form_id is the primary identifier; form_fields.form_name associates child fields.",
+        "field": "Create Form (form_title + form_name)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Form record in forms; related form_fields should be reviewed because deletion cascade is not established from schema.",
+        "field": "Delete Form"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Maps local forms\/form_fields to remote BD forms\/form_fields using form identifiers and external field IDs.",
+        "field": "Sync Form with Brilliant Directories"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "form_fields.form_name matches forms.form_name; BD sync may update the local field_id to the external assigned field ID.",
+        "field": "Save Form Fields"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Deletes form_fields row by field_id and form_name; attempts BD field deletion for allowed forms.",
+        "field": "Delete Single Field"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "Stored on data_posts row; data_posts.user_id links logically to users_data.user_id; data_id=8 and data_type=20 identify event content type.",
+        "field": "Publish? (post_status)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "data_posts.post_id identifies the event; user_id associates it with the member; data_id\/data_type classify the post.",
+        "field": "Event Title (post_title)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "Stored on data_posts; category value is a category label\/string in this code path, not a confirmed FK to a separate event category table.",
+        "field": "Event Category (post_category)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "Stored in data_posts.recurring_type; event record keyed by post_id.",
+        "field": "Recurring Type (recurring_type)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "Stored in additional_fields JSON in local mapping; sent as start_time to BD data_posts API.",
+        "field": "Start Time (start_time)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "No separate table; part of event post's additional_fields JSON when persisted.",
+        "field": "End Time (end_time)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "Stored on data_posts; event row identified by post_id and linked to user_id\/data_id\/data_type.",
+        "field": "Start Date (post_start_date)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "Stored on data_posts.post_expire_date; no separate event table.",
+        "field": "End Date (post_expire_date)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "Local source maps post_promo from additional_fields with post_price fallback; event row keyed by post_id.",
+        "field": "Cost to Attend (post_promo)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "Code prefers additional_fields.post_url and falls back to data_posts.post_org_url; no separate link table.",
+        "field": "External Web Link (post_url)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "Image path is stored in data_posts.post_image; binary file is stored in upload storage, not a relational image table.",
+        "field": "Event Image (post_image \/ post_image_upload)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "Stored in additional_fields JSON locally and included as post_venue in BD API payload.",
+        "field": "Venue Name (post_venue)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "Stored in data_posts.post_location; lat\/lon are stored on the same post row.",
+        "field": "Complete Address (post_location)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "Stored in data_posts.post_tags; no tag junction table confirmed.",
+        "field": "Smart Tags (post_tags)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "Stored in data_posts.post_content; same event row is keyed by post_id.",
+        "field": "Event Description (post_content)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "Stored on data_posts row alongside lon and post_location.",
+        "field": "Map Latitude (lat)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Account > Events",
+        "tab": "Stored on data_posts row alongside lat and post_location.",
+        "field": "Map Longitude (lon)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Website \/ Account Forms",
+        "tab": "Matches forms.form_name to form_fields.form_name; used to identify form configuration.",
+        "field": "Form Name (form_name)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Website \/ Account Forms",
+        "tab": "form_id identifies forms row; form_fields rows are associated by form_name, not a declared form_id FK.",
+        "field": "Form ID (form_id)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Website \/ Account Forms",
+        "tab": "References users_data.user_id; event records use data_posts.user_id.",
+        "field": "Submitted User ID (user_id)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Website \/ Account Forms",
+        "tab": "Security\/session validation only; no business-table relationship.",
+        "field": "CSRF Token (csrf_token)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Website \/ Account Forms",
+        "tab": "Dynamic fields are matched to form_fields.field_name; form type routes to the corresponding target table.",
+        "field": "Contact Form Submission (action=submit_contact_form)"
+    },
+    {
+        "source_file": "bd_work_report",
+        "sheet": "form manager",
+        "page": "Website \/ Account Forms",
+        "tab": "Stored on inquiry or lead record; associated with the submitted form context.",
+        "field": "User Consent (user_consent)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms row selected by form_id; form_name identifies the form configuration.",
+        "field": "Form Title (setting_form_title)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; used by form rendering\/submission configuration.",
+        "field": "Form Action Type (setting_form_action_type)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Application-level relation: users_meta.database='forms' and database_id maps to forms.form_id; key identifies the setting.",
+        "field": "Success Message (setting_form_success_message)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; email_template selects the user notification template.",
+        "field": "Email User On (setting_form_email_on)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; logically references an email template identifier\/name; no enforced FK shown in schema.",
+        "field": "User Email Template (setting_email_template)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; recipient address is configured by form_email_recipient.",
+        "field": "Admin Email On (setting_email_admin)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; logical reference to email template identifier\/name, no FK constraint confirmed.",
+        "field": "Admin Email Template (setting_email_template_admin)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; used with email_admin and email_template_admin.",
+        "field": "Admin Notification Recipients (setting_form_email_recipient)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "forms.form_name is matched to form_fields.form_name; also used to choose form ID mappings and BD sync target.",
+        "field": "Form System Name (setting_form_name)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; layout is consumed by form renderer.",
+        "field": "Form Layout (setting_form_layout)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "No direct relational column identified in forms schema; per-field placeholders are stored in form_fields.field_placeholder.",
+        "field": "Field Placeholder Default (setting_field_placeholder)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; consumed by the form HTML renderer.",
+        "field": "Form CSS Class (setting_form_class)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; referenced by frontend markup\/JS selectors.",
+        "field": "Form Element ID (setting_form_element_id)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; referenced by page\/widget content as a string; no direct FK.",
+        "field": "Form Shortcode (setting_short_code)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms and applied by form rendering; no separate style table.",
+        "field": "Form Inline Style (setting_form_style)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; interpreted with form_action and form_target.",
+        "field": "Form URL (setting_form_url)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; used alongside form_action_type.",
+        "field": "Form Action Container (setting_form_action_div)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; form_database and table_index describe the target data store\/key.",
+        "field": "Submission Table (setting_form_table)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in forms; used together with form_table and form_database.",
+        "field": "Submission Table Index (setting_table_index)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "form_fields.field_id identifies the field; form_name associates it with forms.form_name.",
+        "field": "Field Label (field_text)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "form_fields.form_name associates it to forms.form_name; the variable is mapped by api-contact-form.php to target record fields.",
+        "field": "Field Variable \/ Input Name (field_name)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields; interpreted by api-contact-form.php renderer and synchronized to Brilliant Directories form_fields API.",
+        "field": "Field Type (field_type)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields; fields are loaded by form_name and ordered by field_order.",
+        "field": "Field Order (field_order)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields; renderer outputs required behavior and backend validates submitted values.",
+        "field": "Field Required (field_required)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields; used by frontend field renderer.",
+        "field": "Field Placeholder (field_placeholder)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.field_ldesc and field_sdesc; associated with form through form_name.",
+        "field": "Field Help \/ Long Description (field_ldesc)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.default_value; belongs to a form_fields row.",
+        "field": "Default Value (default_value)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.input_class; rendered into frontend input markup.",
+        "field": "Input CSS Class (input_class)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.input_div_id; display_div_id exists in schema but this save handler writes input_div_id.",
+        "field": "Input Container ID (input_div_id)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.field_input_view; belongs to a form_fields row.",
+        "field": "Input View Enabled (field_input_view)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored inside form_fields.json_meta JSON; field row is identified by field_id.",
+        "field": "Input View Alternate Label (input_view_label)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.field_display_view; display renderer reads this flag.",
+        "field": "Display View Enabled (field_display_view)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored inside form_fields.json_meta JSON; same field_id record.",
+        "field": "Display View Alternate Label (display_view_label)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.field_search_view; read by UI field mapping.",
+        "field": "Search \/ Lead Preview Enabled (field_search_view)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.field_email_view; email renderer uses the field's inclusion setting.",
+        "field": "Email View Enabled (field_email_view)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON.",
+        "field": "Email View Alternate Label (email_view_label)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.field_grid_view; used by grid\/list renderer.",
+        "field": "Grid \/ Table View Enabled (field_grid_view)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON.",
+        "field": "Grid View Alternate Label (grid_view_label)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored as flags inside form_fields.json_meta; interpreted by field parser\/rendering logic.",
+        "field": "Admin Only (field_input_view_admin_only)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.field_options as serialized option pairs\/JSON; field is linked to its form by form_name.",
+        "field": "Field Options (options)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON; validation rules are associated with the field_id.",
+        "field": "Field Validation Enabled (validation.enabled)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON under field_validate.validators.stringLength.",
+        "field": "Minimum Characters (validation.minChars)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON under field_validate.validators.stringLength.",
+        "field": "Maximum Characters (validation.maxChars)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON under stringLength.message.",
+        "field": "Character Length Error Message (validation.charsError)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON under between.min.",
+        "field": "Minimum Numeric Value (validation.minVal)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON under between.max.",
+        "field": "Maximum Numeric Value (validation.maxVal)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON under between.message.",
+        "field": "Numeric Range Error Message (validation.valError)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON under regexp.regexp.",
+        "field": "Regular Expression (validation.regex)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Stored in form_fields.json_meta JSON under regexp.message.",
+        "field": "Regex Error Message (validation.regexError)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "forms.form_id is the primary identifier; form_fields.form_name associates child fields.",
+        "field": "Create Form (form_title + form_name)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Form record in forms; related form_fields should be reviewed because deletion cascade is not established from schema.",
+        "field": "Delete Form"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Maps local forms\/form_fields to remote BD forms\/form_fields using form identifiers and external field IDs.",
+        "field": "Sync Form with Brilliant Directories"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "form_fields.form_name matches forms.form_name; BD sync may update the local field_id to the external assigned field ID.",
+        "field": "Save Form Fields"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Admin > Form Manager \/ Form Builder",
+        "tab": "Deletes form_fields row by field_id and form_name; attempts BD field deletion for allowed forms.",
+        "field": "Delete Single Field"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "Stored on data_posts row; data_posts.user_id links logically to users_data.user_id; data_id=8 and data_type=20 identify event content type.",
+        "field": "Publish? (post_status)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "data_posts.post_id identifies the event; user_id associates it with the member; data_id\/data_type classify the post.",
+        "field": "Event Title (post_title)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "Stored on data_posts; category value is a category label\/string in this code path, not a confirmed FK to a separate event category table.",
+        "field": "Event Category (post_category)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "Stored in data_posts.recurring_type; event record keyed by post_id.",
+        "field": "Recurring Type (recurring_type)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "Stored in additional_fields JSON in local mapping; sent as start_time to BD data_posts API.",
+        "field": "Start Time (start_time)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "No separate table; part of event post's additional_fields JSON when persisted.",
+        "field": "End Time (end_time)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "Stored on data_posts; event row identified by post_id and linked to user_id\/data_id\/data_type.",
+        "field": "Start Date (post_start_date)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "Stored on data_posts.post_expire_date; no separate event table.",
+        "field": "End Date (post_expire_date)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "Local source maps post_promo from additional_fields with post_price fallback; event row keyed by post_id.",
+        "field": "Cost to Attend (post_promo)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "Code prefers additional_fields.post_url and falls back to data_posts.post_org_url; no separate link table.",
+        "field": "External Web Link (post_url)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "Image path is stored in data_posts.post_image; binary file is stored in upload storage, not a relational image table.",
+        "field": "Event Image (post_image \/ post_image_upload)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "Stored in additional_fields JSON locally and included as post_venue in BD API payload.",
+        "field": "Venue Name (post_venue)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "Stored in data_posts.post_location; lat\/lon are stored on the same post row.",
+        "field": "Complete Address (post_location)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "Stored in data_posts.post_tags; no tag junction table confirmed.",
+        "field": "Smart Tags (post_tags)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "Stored in data_posts.post_content; same event row is keyed by post_id.",
+        "field": "Event Description (post_content)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "Stored on data_posts row alongside lon and post_location.",
+        "field": "Map Latitude (lat)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Account > Events",
+        "tab": "Stored on data_posts row alongside lat and post_location.",
+        "field": "Map Longitude (lon)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Website \/ Account Forms",
+        "tab": "Matches forms.form_name to form_fields.form_name; used to identify form configuration.",
+        "field": "Form Name (form_name)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Website \/ Account Forms",
+        "tab": "form_id identifies forms row; form_fields rows are associated by form_name, not a declared form_id FK.",
+        "field": "Form ID (form_id)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Website \/ Account Forms",
+        "tab": "References users_data.user_id; event records use data_posts.user_id.",
+        "field": "Submitted User ID (user_id)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Website \/ Account Forms",
+        "tab": "Security\/session validation only; no business-table relationship.",
+        "field": "CSRF Token (csrf_token)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Website \/ Account Forms",
+        "tab": "Dynamic fields are matched to form_fields.field_name; form type routes to the corresponding target table.",
+        "field": "Contact Form Submission (action=submit_contact_form)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "Additional Field Inventory",
+        "page": "Website \/ Account Forms",
+        "tab": "Stored on inquiry or lead record; associated with the submitted form context.",
+        "field": "User Consent (user_consent)"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "API Endpoints",
+        "page": "GET",
+        "tab": "formBuilder.php?form_name={form_name}",
+        "field": "Loads Form Builder editor and selected form metadata\/fields."
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "API Endpoints",
+        "page": "POST",
+        "tab": "formBuilder.php?action=create_form",
+        "field": "Creates a new form and synchronizes local\/BD form metadata where supported."
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "API Endpoints",
+        "page": "POST",
+        "tab": "formBuilder.php?action=save_form_settings",
+        "field": "Saves form-level settings; stores success message in users_meta."
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "API Endpoints",
+        "page": "POST",
+        "tab": "formBuilder.php?action=save_form_fields&form_name={form_name}",
+        "field": "Creates\/updates configured fields and synchronizes supported fields to Brilliant Directories."
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "API Endpoints",
+        "page": "POST",
+        "tab": "formBuilder.php?action=delete_form_field",
+        "field": "Deletes a field locally and attempts BD deletion for supported form names."
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "API Endpoints",
+        "page": "GET",
+        "tab": "formBuilder.php?action=sync_bd_form&form_name={form_name}",
+        "field": "Synchronizes or fetches the selected form from Brilliant Directories."
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "API Endpoints",
+        "page": "POST",
+        "tab": "\/api-contact-form.php",
+        "field": "Handles form submissions; form_name determines the form-specific processing branch."
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "API Endpoints",
+        "page": "POST",
+        "tab": "\/account\/events\/add.php",
+        "field": "Event create\/edit page submits event form to API handler via form action."
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "API Endpoints",
+        "page": "GET",
+        "tab": "\/account\/events\/view.php",
+        "field": "Loads member's event listing table and supports external_action=getresults listing response."
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "API Endpoints",
+        "page": "GET",
+        "tab": "\/account\/events\/view.php?action=delete&post_id={post_id}",
+        "field": "Deletes the selected event post after ownership\/context checks."
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "API Endpoints",
+        "page": "GET",
+        "tab": "\/account\/events\/view.php?external_action=getresults&header_type=json&dataId=8&dataType=20",
+        "field": "Returns event listing rows for the account data table."
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "API Endpoints",
+        "page": "POST",
+        "tab": "Brilliant Directories API: \/api\/v2\/form\/update",
+        "field": "Updates remote form metadata."
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "API Endpoints",
+        "page": "POST",
+        "tab": "Brilliant Directories API: \/api\/v2\/form_fields\/create",
+        "field": "Creates remote form field definition."
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "API Endpoints",
+        "page": "POST",
+        "tab": "Brilliant Directories API: \/api\/v2\/form_fields\/update",
+        "field": "Updates remote form field definition."
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "API Endpoints",
+        "page": "DELETE",
+        "tab": "Brilliant Directories API: \/api\/v2\/form_fields\/delete",
+        "field": "Deletes remote form field definition."
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "API Endpoints",
+        "page": "POST\/PUT",
+        "tab": "Brilliant Directories API: \/api\/v2\/data_posts\/create and \/api\/v2\/data_posts\/update",
+        "field": "Creates or updates event post content remotely."
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "DB Relationships",
+        "page": "forms",
+        "tab": "form_id",
+        "field": "Primary key"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "DB Relationships",
+        "page": "forms",
+        "tab": "form_name",
+        "field": "Application-level relation"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "DB Relationships",
+        "page": "form_fields",
+        "tab": "field_id",
+        "field": "Primary key"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "DB Relationships",
+        "page": "form_fields",
+        "tab": "form_name",
+        "field": "Application-level relation"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "DB Relationships",
+        "page": "users_meta",
+        "tab": "database \/ database_id \/ key",
+        "field": "Polymorphic relation"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "DB Relationships",
+        "page": "data_posts",
+        "tab": "post_id",
+        "field": "Primary key"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "DB Relationships",
+        "page": "data_posts",
+        "tab": "user_id",
+        "field": "Member ownership relation"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "DB Relationships",
+        "page": "data_posts",
+        "tab": "additional_fields",
+        "field": "JSON\/application relation"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "DB Relationships",
+        "page": "data_posts",
+        "tab": "data_id \/ data_type",
+        "field": "Content-type relation"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "DB Relationships",
+        "page": "form_inquiries",
+        "tab": "inquiry_id",
+        "field": "Primary key"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "DB Relationships",
+        "page": "leads",
+        "tab": "lead_id",
+        "field": "Primary key"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "DB Relationships",
+        "page": "users_portfolio_groups",
+        "tab": "group_id",
+        "field": "Primary key"
+    },
+    {
+        "source_file": "clonebd_additional",
+        "sheet": "DB Relationships",
+        "page": "Brilliant Directories remote forms",
+        "tab": "remote form\/field IDs",
+        "field": "External mapping"
+    }
+]

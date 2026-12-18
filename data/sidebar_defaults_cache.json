@@ -1,0 +1,44 @@
+[
+    {
+        "sidebar_id": 44,
+        "name": "Personal Post Feed",
+        "short_code": "[sidebar=Personal Post Feed]",
+        "is_default": true,
+        "revision_timestamp": "2020-12-16 15:40:49"
+    },
+    {
+        "sidebar_id": 43,
+        "name": "Global Website Search",
+        "short_code": "[sidebar=Global Website Search]",
+        "is_default": true,
+        "revision_timestamp": "2020-08-20 18:28:57"
+    },
+    {
+        "sidebar_id": 41,
+        "name": "Post Single Page",
+        "short_code": "[sidebar=Post Single Page]",
+        "is_default": true,
+        "revision_timestamp": "2020-08-13 13:11:13"
+    },
+    {
+        "sidebar_id": 40,
+        "name": "Member Profile Page",
+        "short_code": "[sidebar=Member Profile Page]",
+        "is_default": true,
+        "revision_timestamp": "2020-08-13 13:06:40"
+    },
+    {
+        "sidebar_id": 38,
+        "name": "Post Search Result",
+        "short_code": "[sidebar=Post Search Result]",
+        "is_default": true,
+        "revision_timestamp": "2026-12-10 11:20:13"
+    },
+    {
+        "sidebar_id": 7,
+        "name": "Member Search Result",
+        "short_code": "[sidebar=Member Search Result]",
+        "is_default": true,
+        "revision_timestamp": "2026-12-07 23:28:09"
+    }
+]

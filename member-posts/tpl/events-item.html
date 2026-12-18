@@ -1,0 +1,49 @@
+<div class="search_result row-fluid member-level-2" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+    <meta itemprop="position" content="1">
+    <meta itemprop="url" content="/{{PATH}}">
+    <meta itemprop="name" content="{{TITLE}}">
+    <div class="grid_element thumbnail ev-card">
+        <div class="ev-card-media">
+            {{DATE_BADGE_HTML}}
+            <span class="ev-card-price-badge {{PRICE_BADGE_CLASS}}">{{PRICE_BADGE}}</span>
+            <a title="{{TITLE}}" href="/{{PATH}}" class="ev-card-img-link">
+                <img class="search_result_image ev-card-img" alt="{{TITLE}}" title="{{TITLE}}" src="{{THUMB}}" />
+            </a>
+        </div>
+
+        <div class="caption ev-card-body">
+            <div class="ev-card-meta">
+                <span>Posted {{POSTED}}</span>
+                <span class="posted-by inline-block">
+                    by <a class="bold" href="{{AUTHOR_URL}}" title="Posted By {{AUTHOR}}">{{AUTHOR}}</a>
+                </span>
+            </div>
+
+            <a class="ev-card-title" title="{{TITLE}}" href="/{{PATH}}">{{TITLE}}</a>
+
+            <div class="ev-card-datetime">
+                <i class="fa fa-calendar"></i>
+                <b>{{START_DATE}}</b>
+                <span class="inline-block">{{START_TIME}}</span>
+            </div>
+
+            <div class="ev-card-location">
+                <i class="fa fa-map-marker"></i>
+                <b>{{VENUE}}</b>
+                <span>{{LOCATION}}</span>
+            </div>
+
+            <p class="ev-card-desc">{{EXCERPT}}</p>
+
+            <div class="ev-card-footer">
+                <a title="{{TITLE}}" class="btn btn-primary btn-sm view-details ev-card-details-btn" href="/{{PATH}}">View More</a>
+                <div class="ev-card-actions favorite_button">
+                    <span class="postItem" data-userid="{{USER_ID}}" data-datatype="20" data-dataid="8" data-postid="{{POST_ID}}"></span><button class="item-post-list-{{POST_ID}} favorite fa fa-heart" aria-label="SAVE" data-count="" data-postid="{{POST_ID}}" data-state="0" data-activefeature="1" data-activefavorite="Guild Master Atelier" data-toggle="modal" data-target="#myModal"><span id="bookmark-content">SAVE</span> <span class="" id="number-{{POST_ID}}"></span></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="clearfix"></div>
+<hr>
+<span class="google-pin-location post" id="google-pin" data-lat="{{LAT}}" data-lng="{{LNG}}" data-name="{{TITLE}}" data-filename="{{PATH}}" data-photo="{{PHOTO}}" data-promo="" data-expire="{{EXPIRE}}"></span>

@@ -1,0 +1,1366 @@
+{
+    "_meta": {
+        "version": 3,
+        "note": "BD Forge upload catalog - widget embeds base64 copy at deploy; Python client reads this file.",
+        "groups": [
+            {
+                "id": "brand",
+                "label": "General Settings - Brand Images"
+            },
+            {
+                "id": "design_homepage",
+                "label": "Design Settings - Homepage"
+            },
+            {
+                "id": "design_banners",
+                "label": "Design Settings - Banner ads (9 slots)"
+            },
+            {
+                "id": "design_custom",
+                "label": "Design / Website - Custom key"
+            },
+            {
+                "id": "pages",
+                "label": "Web Pages (list_seo)"
+            },
+            {
+                "id": "categories",
+                "label": "Member Categories"
+            },
+            {
+                "id": "posts",
+                "label": "Posts (data_posts)"
+            },
+            {
+                "id": "albums",
+                "label": "Multi-image albums (users_portfolio)"
+            },
+            {
+                "id": "members",
+                "label": "Members (users_photo)"
+            },
+            {
+                "id": "reviews",
+                "label": "Reviews (users_reviews)"
+            },
+            {
+                "id": "editor",
+                "label": "Froala / editor assets"
+            },
+            {
+                "id": "forms",
+                "label": "Form file uploads"
+            },
+            {
+                "id": "other",
+                "label": "Other"
+            }
+        ],
+        "default_allow_ext": [
+            "png",
+            "jpg",
+            "jpeg",
+            "gif",
+            "svg",
+            "webp"
+        ],
+        "deny_ext": [
+            "php",
+            "phtml",
+            "php3",
+            "php4",
+            "php5",
+            "phar",
+            "exe",
+            "sh",
+            "bat",
+            "cmd",
+            "js",
+            "html",
+            "htm"
+        ],
+        "max_bytes": 8388608
+    },
+    "targets": {
+        "brand_website_logo": {
+            "label": "Website Logo",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "brand",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_settings",
+                    "key_col": "field",
+                    "val_col": "result",
+                    "key": "website_logo"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "website_logo"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "brand_email_logo": {
+            "label": "Email Template Logo",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "brand",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_settings",
+                    "key_col": "field",
+                    "val_col": "result",
+                    "key": "email_logo"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "brand_invoice_logo": {
+            "label": "Invoice Logo (JPG)",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "brand",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_settings",
+                    "key_col": "field",
+                    "val_col": "result",
+                    "key": "invoice_logo"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null,
+            "allow_ext": [
+                "jpg",
+                "jpeg"
+            ]
+        },
+        "brand_favicon": {
+            "label": "Favicon",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "brand",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_settings",
+                    "key_col": "field",
+                    "val_col": "result",
+                    "key": "favicon"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "favicon"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "brand_default_member_photo": {
+            "label": "Default Member Photo",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "brand",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_settings",
+                    "key_col": "field",
+                    "val_col": "result",
+                    "key": "default_member_photo"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "default_profile_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "brand_default_member_logo": {
+            "label": "Default Member Logo",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "brand",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_settings",
+                    "key_col": "field",
+                    "val_col": "result",
+                    "key": "default_member_logo"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "default_logo_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "brand_default_member_cover": {
+            "label": "Default Member Cover",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "brand",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_settings",
+                    "key_col": "field",
+                    "val_col": "result",
+                    "key": "default_cover_image"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "default_cover_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "brand_default_social_image": {
+            "label": "Default Social Media Image",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "brand",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_settings",
+                    "key_col": "field",
+                    "val_col": "result",
+                    "key": "default_social_media_image"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "default_social_media_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "brand_member_badge": {
+            "label": "Member Badge Image",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "brand",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_settings",
+                    "key_col": "field",
+                    "val_col": "result",
+                    "key": "member_badge_image"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "member_badge_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "brand_verified_member_image": {
+            "label": "Verified Member Icon",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "brand",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_settings",
+                    "key_col": "field",
+                    "val_col": "result",
+                    "key": "verified_member_image"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "verified_member_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "brand_map_pin": {
+            "label": "Google Map Pin / Default Category Icon",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "brand",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_settings",
+                    "key_col": "field",
+                    "val_col": "result",
+                    "key": "default_top_category_icon"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "google_map_pin_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "brand_all_locations_badge": {
+            "label": "All Locations Badge",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "brand",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_settings",
+                    "key_col": "field",
+                    "val_col": "result",
+                    "key": "all_locations_badge_image"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "all_locations_badge_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "brand_post_placeholder": {
+            "label": "Post Search Results Placeholder",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "brand",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_settings",
+                    "key_col": "field",
+                    "val_col": "result",
+                    "key": "default_member_feature_image"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "post_search_results_placeholder_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "brand_watermark": {
+            "label": "Watermark Image",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "brand",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_settings",
+                    "key_col": "field",
+                    "val_col": "result",
+                    "key": "watermark_image"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "watermark_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "brand_website_background": {
+            "label": "Website Background",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "brand",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "website_background"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "brand_website_mascot": {
+            "label": "Website Mascot",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "brand",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "website_mascot"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_homepage_hero": {
+            "label": "Homepage Hero Background",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_homepage",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "custom_76"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "homepage_background_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_homepage_hero_mobile": {
+            "label": "Homepage Hero Mobile Background",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_homepage",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "mobile_custom_76"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "homepage_mobile_background_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_homepage_slide_1": {
+            "label": "Homepage Slider - Slide 1",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_homepage",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "custom_82"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "homepage_slide_1_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_homepage_slide_2": {
+            "label": "Homepage Slider - Slide 2",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_homepage",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "custom_84"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "homepage_slide_2_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_homepage_slide_3": {
+            "label": "Homepage Slider - Slide 3",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_homepage",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "custom_86"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "homepage_slide_3_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_homepage_slide_4": {
+            "label": "Homepage Slider - Slide 4",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_homepage",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "custom_88"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "homepage_slide_4_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_homepage_slide_5": {
+            "label": "Homepage Slider - Slide 5",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_homepage",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "custom_90"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "homepage_slide_5_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_homepage_slide_6": {
+            "label": "Homepage Slider - Slide 6",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_homepage",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "custom_92"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "homepage_slide_6_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_homepage_slide_7": {
+            "label": "Homepage Slider - Slide 7",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_homepage",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "custom_94"
+                },
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "homepage_slide_7_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_homepage_slide_8": {
+            "label": "Homepage Slider - Slide 8",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_homepage",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "homepage_slide_8_image"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_setting": {
+            "label": "Custom Design Setting (runtime key)",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_custom",
+            "auto_apply_setting": false,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "__RUNTIME__"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null,
+            "note": "Pass setting_key = website_design_settings.setting_name"
+        },
+        "website_setting": {
+            "label": "Custom Website Setting (runtime field)",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_custom",
+            "auto_apply_setting": false,
+            "settings": [
+                {
+                    "table": "website_settings",
+                    "key_col": "field",
+                    "val_col": "result",
+                    "key": "__RUNTIME__"
+                }
+            ],
+            "note": "Pass setting_key = website_settings.field name"
+        },
+        "design_banner_ad_1": {
+            "label": "Banner Ad - slot 1",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_banners",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "banner_ad_image_1"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_banner_ad_2": {
+            "label": "Banner Ad - slot 2",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_banners",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "banner_ad_image_2"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_banner_ad_3": {
+            "label": "Banner Ad - slot 3",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_banners",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "banner_ad_image_3"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_banner_ad_4": {
+            "label": "Banner Ad - slot 4",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_banners",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "banner_ad_image_4"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_banner_ad_5": {
+            "label": "Banner Ad - slot 5",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_banners",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "banner_ad_image_5"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_banner_ad_6": {
+            "label": "Banner Ad - slot 6",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_banners",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "banner_ad_image_6"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_banner_ad_7": {
+            "label": "Banner Ad - slot 7",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_banners",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "banner_ad_image_7"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_banner_ad_8": {
+            "label": "Banner Ad - slot 8",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_banners",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "banner_ad_image_8"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "design_banner_ad_9": {
+            "label": "Banner Ad - slot 9",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "design_banners",
+            "auto_apply_setting": true,
+            "settings": [
+                {
+                    "table": "website_design_settings",
+                    "key_col": "setting_name",
+                    "val_col": "setting_value",
+                    "insert_cols": {
+                        "layout_group": "default_layout"
+                    },
+                    "key": "banner_ad_image_9"
+                }
+            ],
+            "image_settings_key": null,
+            "db_photo": null
+        },
+        "page_hero_image": {
+            "label": "Web Page Hero Image",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "pages",
+            "auto_apply_setting": true,
+            "image_settings_key": null,
+            "db_photo": null,
+            "needs": [
+                "seo_id"
+            ],
+            "db_apply": [
+                {
+                    "table": "list_seo",
+                    "id_col": "seo_id",
+                    "id_param": "seo_id",
+                    "field": "hero_image"
+                }
+            ]
+        },
+        "page_facebook_image": {
+            "label": "Web Page Social Share Image",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "pages",
+            "auto_apply_setting": true,
+            "image_settings_key": null,
+            "db_photo": null,
+            "needs": [
+                "seo_id"
+            ],
+            "db_apply": [
+                {
+                    "table": "list_seo",
+                    "id_col": "seo_id",
+                    "id_param": "seo_id",
+                    "field": "facebook_image"
+                }
+            ]
+        },
+        "posttype_hero_image": {
+            "label": "Web Page Hero (alias: posttype_hero_image)",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "pages",
+            "auto_apply_setting": true,
+            "image_settings_key": null,
+            "db_photo": null,
+            "needs": [
+                "seo_id"
+            ],
+            "db_apply": [
+                {
+                    "table": "list_seo",
+                    "id_col": "seo_id",
+                    "id_param": "seo_id",
+                    "field": "hero_image"
+                }
+            ]
+        },
+        "category_top_image": {
+            "label": "Top Category Homepage Image",
+            "folder": "/images/member-categories/top-categories/",
+            "scope": "site",
+            "group": "categories",
+            "auto_apply_setting": true,
+            "needs": [
+                "profession_id"
+            ],
+            "db_apply": [
+                {
+                    "table": "list_professions",
+                    "id_col": "profession_id",
+                    "id_param": "profession_id",
+                    "field": "image"
+                }
+            ]
+        },
+        "category_sub_image": {
+            "label": "Sub / Sub-Sub Category Homepage Image",
+            "folder": "/images/member-categories/sub-categories/",
+            "scope": "site",
+            "group": "categories",
+            "auto_apply_setting": true,
+            "needs": [
+                "service_id"
+            ],
+            "db_apply": [
+                {
+                    "table": "list_services",
+                    "id_col": "service_id",
+                    "id_param": "service_id",
+                    "field": "image"
+                }
+            ]
+        },
+        "category_top_icon": {
+            "label": "Top Category Icon",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "categories",
+            "auto_apply_setting": true,
+            "needs": [
+                "profession_id"
+            ],
+            "db_apply": [
+                {
+                    "table": "list_professions",
+                    "id_col": "profession_id",
+                    "id_param": "profession_id",
+                    "field": "icon"
+                }
+            ]
+        },
+        "category_sub_icon": {
+            "label": "Sub / Sub-Sub Category Icon",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "categories",
+            "auto_apply_setting": true,
+            "needs": [
+                "service_id"
+            ],
+            "db_apply": [
+                {
+                    "table": "list_services",
+                    "id_col": "service_id",
+                    "id_param": "service_id",
+                    "field": "icon"
+                }
+            ]
+        },
+        "category_image": {
+            "label": "Category Image (top OR sub - pass profession_id or service_id)",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "categories",
+            "auto_apply_setting": true,
+            "needs_any": [
+                "profession_id",
+                "service_id"
+            ],
+            "db_apply": [
+                {
+                    "table": "list_professions",
+                    "id_col": "profession_id",
+                    "id_param": "profession_id",
+                    "field": "image"
+                },
+                {
+                    "table": "list_services",
+                    "id_col": "service_id",
+                    "id_param": "service_id",
+                    "field": "image"
+                }
+            ]
+        },
+        "post_feature_image": {
+            "label": "Single-Image Post Feature Image",
+            "folder": "/pictures/post/",
+            "scope": "site",
+            "group": "posts",
+            "auto_apply_setting": true,
+            "needs": [
+                "post_id"
+            ],
+            "image_settings_key": "single_photo_post_large",
+            "db_apply": [
+                {
+                    "table": "data_posts",
+                    "id_col": "post_id",
+                    "id_param": "post_id",
+                    "field": "post_image"
+                }
+            ]
+        },
+        "post_digital_product_file": {
+            "label": "Digital Product Download (PDF / file on post)",
+            "folder": "/uploads/digital/",
+            "scope": "site",
+            "group": "posts",
+            "auto_apply_setting": true,
+            "needs": [
+                "post_id"
+            ],
+            "allow_ext": [
+                "pdf",
+                "zip",
+                "txt",
+                "doc",
+                "docx",
+                "xls",
+                "xlsx",
+                "ppt",
+                "pptx"
+            ],
+            "db_apply": [
+                {
+                    "table": "data_posts",
+                    "id_col": "post_id",
+                    "id_param": "post_id",
+                    "field": "post_file"
+                }
+            ]
+        },
+        "multi_album_gallery_photo": {
+            "label": "Multi-Image Album - add gallery photo",
+            "folder": "/pictures/portfolio/",
+            "scope": "site",
+            "group": "albums",
+            "auto_apply_setting": true,
+            "needs": [
+                "group_id"
+            ],
+            "image_settings_key": "multi_photo_post_large",
+            "db_apply": [
+                {
+                    "table": "users_portfolio",
+                    "op": "insert",
+                    "field": "file",
+                    "id_col": "group_id",
+                    "id_param": "group_id",
+                    "extra_cols": {
+                        "order": {
+                            "param": "photo_order",
+                            "default": "0"
+                        },
+                        "user_id": {
+                            "param": "user_id"
+                        }
+                    }
+                }
+            ],
+            "note": "users_portfolio row; pass group_id (album), optional photo_order and user_id"
+        },
+        "multi_album_cover_image": {
+            "label": "Multi-Image Album - cover image",
+            "folder": "/pictures/portfolio/",
+            "scope": "site",
+            "group": "albums",
+            "auto_apply_setting": true,
+            "needs": [
+                "group_id"
+            ],
+            "db_apply": [
+                {
+                    "table": "users_portfolio_groups",
+                    "id_col": "group_id",
+                    "id_param": "group_id",
+                    "field": "group_image"
+                }
+            ]
+        },
+        "member_profile_photo": {
+            "label": "Member Profile Photo",
+            "folder": "/pictures/profile/",
+            "scope": "user",
+            "group": "members",
+            "name_prefix": "pimage",
+            "image_settings_key": "profile_photo",
+            "auto_apply_setting": true,
+            "db_photo": {
+                "type": "photo"
+            }
+        },
+        "member_logo": {
+            "label": "Member Logo",
+            "folder": "/logos/profile/",
+            "scope": "user",
+            "group": "members",
+            "name_prefix": "limage",
+            "image_settings_key": "profile_logo",
+            "auto_apply_setting": true,
+            "db_photo": {
+                "type": "logo"
+            }
+        },
+        "member_cover": {
+            "label": "Member Cover",
+            "folder": "/covers/profile/",
+            "scope": "user",
+            "group": "members",
+            "name_prefix": "cimage",
+            "image_settings_key": "profile_cover",
+            "auto_apply_setting": true,
+            "db_photo": {
+                "type": "cover_photo"
+            }
+        },
+        "editor_inline_image": {
+            "label": "Froala / rich editor inline image",
+            "folder": "/images/",
+            "scope": "site",
+            "group": "editor",
+            "auto_apply_setting": false,
+            "note": "Upload only; paste returned URL into post_content / page content / form HTML"
+        },
+        "editor_member_image": {
+            "label": "Froala member upload image",
+            "folder": "/pictures/post/",
+            "scope": "site",
+            "group": "editor",
+            "auto_apply_setting": false,
+            "image_settings_key": "single_photo_post_large"
+        },
+        "form_file_field": {
+            "label": "Public form File field (storage path)",
+            "folder": "/uploads/form/",
+            "scope": "site",
+            "group": "forms",
+            "auto_apply_setting": false,
+            "allow_ext": [
+                "png",
+                "jpg",
+                "jpeg",
+                "gif",
+                "svg",
+                "webp",
+                "pdf",
+                "txt",
+                "csv",
+                "doc",
+                "docx",
+                "xls",
+                "xlsx",
+                "ppt",
+                "pptx"
+            ],
+            "note": "BD stores form uploads on disk; link path in inquiry or users_meta manually if needed"
+        },
+        "review_photo": {
+            "label": "Review photo (Reviews add-on slot 1-5)",
+            "folder": "/images/reviews/",
+            "scope": "site",
+            "group": "reviews",
+            "auto_apply_setting": true,
+            "needs": [
+                "review_id",
+                "review_photo_slot"
+            ],
+            "db_apply": [
+                {
+                    "table": "users_reviews",
+                    "id_col": "review_id",
+                    "id_param": "review_id",
+                    "field": "__RUNTIME__"
+                }
+            ],
+            "note": "review_photo_slot 1-5 maps to review_image / review_image_2 etc.; or pass db_field"
+        },
+        "generic_file": {
+            "label": "Generic File (Media Manager path only)",
+            "folder": "/uploads/",
+            "scope": "site",
+            "group": "other",
+            "auto_apply_setting": false,
+            "allow_ext": [
+                "png",
+                "jpg",
+                "jpeg",
+                "gif",
+                "svg",
+                "webp",
+                "pdf",
+                "txt",
+                "csv",
+                "doc",
+                "docx",
+                "xls",
+                "xlsx",
+                "ppt",
+                "pptx"
+            ]
+        },
+        "category_subsub_image": {
+            "label": "Sub-Sub Category Homepage Image",
+            "folder": "/images/member-categories/sub-sub-categories/",
+            "scope": "site",
+            "group": "categories",
+            "auto_apply_setting": true,
+            "needs": [
+                "service_id"
+            ],
+            "db_apply": [
+                {
+                    "table": "list_services",
+                    "id_col": "service_id",
+                    "id_param": "service_id",
+                    "field": "image"
+                }
+            ]
+        }
+    }
+}

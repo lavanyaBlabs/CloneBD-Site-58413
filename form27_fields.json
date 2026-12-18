@@ -1,0 +1,233 @@
+[
+    {
+        "id": "fld_682",
+        "db_id": 682,
+        "type": "Section Title",
+        "label": "%%%write_about_you%%%",
+        "variable": "",
+        "required": false,
+        "placeholder": "",
+        "helpText": "",
+        "defaultValue": "",
+        "cssClass": "form-control",
+        "outerId": "",
+        "options": [],
+        "validation": {
+            "enabled": false,
+            "minChars": "",
+            "maxChars": "",
+            "charsError": "",
+            "minVal": "",
+            "maxVal": "",
+            "valError": "",
+            "regex": "^[a-zA-Z0-9,_]+$",
+            "regexError": ""
+        },
+        "display": {
+            "inputView": true,
+            "displayView": false,
+            "leadPreviews": false,
+            "includeInEmails": true,
+            "tableView": true,
+            "adminOnly": false,
+            "altInput": "",
+            "altDisplay": "",
+            "altEmail": "",
+            "altTable": ""
+        }
+    },
+    {
+        "id": "fld_2217",
+        "db_id": 2217,
+        "type": "Dropdown List",
+        "label": "publish",
+        "variable": "custom_field_464",
+        "required": false,
+        "placeholder": "Enter details",
+        "helpText": "",
+        "defaultValue": "",
+        "cssClass": "form-control",
+        "outerId": "",
+        "options": [
+            {
+                "label": "yes",
+                "value": "yes"
+            },
+            {
+                "label": "no",
+                "value": "no"
+            }
+        ],
+        "validation": {
+            "enabled": false,
+            "minChars": "",
+            "maxChars": "",
+            "charsError": "",
+            "minVal": "",
+            "maxVal": "",
+            "valError": "",
+            "regex": "",
+            "regexError": ""
+        },
+        "display": {
+            "inputView": true,
+            "displayView": true,
+            "leadPreviews": false,
+            "includeInEmails": true,
+            "tableView": true,
+            "adminOnly": false,
+            "altInput": "",
+            "altDisplay": "",
+            "altEmail": "",
+            "altTable": ""
+        }
+    },
+    {
+        "id": "fld_683",
+        "db_id": 683,
+        "type": "Help Alert Box",
+        "label": "%%%listing_about_tooltip%%%",
+        "variable": "",
+        "required": false,
+        "placeholder": "",
+        "helpText": "",
+        "defaultValue": "",
+        "cssClass": "form-control",
+        "outerId": "",
+        "options": [],
+        "validation": {
+            "enabled": false,
+            "minChars": "",
+            "maxChars": "",
+            "charsError": "",
+            "minVal": "",
+            "maxVal": "",
+            "valError": "",
+            "regex": "^[a-zA-Z0-9,_]+$",
+            "regexError": ""
+        },
+        "display": {
+            "inputView": true,
+            "displayView": true,
+            "leadPreviews": false,
+            "includeInEmails": true,
+            "tableView": true,
+            "adminOnly": false,
+            "altInput": "",
+            "altDisplay": "",
+            "altEmail": "",
+            "altTable": ""
+        }
+    },
+    {
+        "id": "fld_684",
+        "db_id": 684,
+        "type": "Custom HTML",
+        "label": "<div class=\"clearfix\"><\/div>",
+        "variable": "div class clearfix div",
+        "required": false,
+        "placeholder": "",
+        "helpText": "",
+        "defaultValue": "",
+        "cssClass": "form-control",
+        "outerId": "",
+        "options": [],
+        "validation": {
+            "enabled": false,
+            "minChars": "",
+            "maxChars": "",
+            "charsError": "",
+            "minVal": "",
+            "maxVal": "",
+            "valError": "",
+            "regex": "^[a-zA-Z0-9,_]+$",
+            "regexError": ""
+        },
+        "display": {
+            "inputView": true,
+            "displayView": true,
+            "leadPreviews": true,
+            "includeInEmails": true,
+            "tableView": true,
+            "adminOnly": false,
+            "altInput": "",
+            "altDisplay": "",
+            "altEmail": "",
+            "altTable": ""
+        }
+    },
+    {
+        "id": "fld_685",
+        "db_id": 685,
+        "type": "Froala Text Editor - Image Upload",
+        "label": "About Me \/ Company Story",
+        "variable": "about_me",
+        "required": false,
+        "placeholder": "Tell members and clients about your journey and expertise...",
+        "helpText": "Use Ctrl + C to Copy --- Use Ctrl + V to Paste",
+        "defaultValue": "",
+        "cssClass": "form-control",
+        "outerId": "",
+        "options": [],
+        "validation": {
+            "enabled": false,
+            "minChars": "",
+            "maxChars": "",
+            "charsError": "",
+            "minVal": "",
+            "maxVal": "",
+            "valError": "",
+            "regex": "^[a-zA-Z0-9,_]+$",
+            "regexError": ""
+        },
+        "display": {
+            "inputView": true,
+            "displayView": true,
+            "leadPreviews": false,
+            "includeInEmails": true,
+            "tableView": true,
+            "adminOnly": false,
+            "altInput": "",
+            "altDisplay": "",
+            "altEmail": "",
+            "altTable": ""
+        }
+    },
+    {
+        "id": "fld_686",
+        "db_id": 686,
+        "type": "Submit Form Button",
+        "label": "%%%contact_save_continue%%%",
+        "variable": "save_button",
+        "required": false,
+        "placeholder": "",
+        "helpText": "",
+        "defaultValue": "",
+        "cssClass": "btn btn-success btn-lg btn-block tmargin",
+        "outerId": "",
+        "options": [],
+        "validation": {
+            "enabled": false,
+            "minChars": "",
+            "maxChars": "",
+            "charsError": "",
+            "minVal": "",
+            "maxVal": "",
+            "valError": "",
+            "regex": "^[a-zA-Z0-9,_]+$",
+            "regexError": ""
+        },
+        "display": {
+            "inputView": true,
+            "displayView": false,
+            "leadPreviews": false,
+            "includeInEmails": true,
+            "tableView": true,
+            "adminOnly": false,
+            "altInput": "",
+            "altDisplay": "",
+            "altEmail": "",
+            "altTable": ""
+        }
+    }
+]

@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+/config.php
+
+# Dependencies & archives
+vendor/
+*.zip
+
+# Databases, logs & temporary directories
+*.sql
+*.log
+/backups/
+/reference-database/
+/uploads/
+/scratch/
+/covers/scratch/
+/temp_orig/
+scratch/cookie.txt
+
+# Browser profiles & session artifacts
+chrome_user_data/
+sess_*
+
+# Non-runtime backup & debug artifacts
+*.bak
+*.bak_*
+*_backup.php
+*_backup_*.php
+!postTypes_edit_backup.php
+verify_crop.png
+zoom_crops.ps1

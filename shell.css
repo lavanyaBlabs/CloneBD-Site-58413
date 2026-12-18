@@ -1,0 +1,876 @@
+/* ==========================================================================
+   BRILLIANT DIRECTORIES ADMIN SHELL CSS (PIXEL-PERFECT REPLICATION)
+   Exact match to ww2.managemydirectory.com/admin/index.php
+   ========================================================================== */
+
+/* Universal Reset */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body.body {
+    margin: 0 !important;
+    padding: 0 !important;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    background-color: #1b1c1e !important;
+    color: #1e293b !important;
+    font-size: 13px !important;
+    line-height: 1.4 !important;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================================================
+   1. TOP NAVIGATION BAR (HEIGHT: 42px, COLOR: #1b1c1e)
+   ========================================================================== */
+.top_menu.bd\:shell-top,
+.top_menu {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    height: 42px !important;
+    min-height: 42px !important;
+    max-height: 42px !important;
+    background: #1b1c1e !important; /* User requested #1b1c1e background */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 0 16px !important;
+    z-index: 1000 !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25) !important;
+}
+
+/* Top Left: Switch Website */
+.top_menu_left.bd\:shell-top-left,
+.top_menu_left {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    flex-shrink: 0 !important;
+}
+
+.bd\:shell-menu-btn {
+    display: none !important; /* Hidden on desktop to match reference */
+}
+
+.switch-website-link.bd\:shell-top-link,
+.switch-website-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    color: #cbd5e1 !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    font-size: 13px !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    transition: color 0.15s ease !important;
+}
+
+.switch-website-link:hover {
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+.switch-website-link i {
+    font-size: 16px !important;
+    color: #94a3b8 !important;
+}
+
+.switch-website-link:hover i {
+    color: #ffffff !important;
+}
+
+/* ==========================================================================
+   2. UNIVERSAL SEARCH CAPSULE (SIZE: 380px x 28px, BORDER RADIUS: 6px (+2px))
+   ========================================================================== */
+.bd-universal-search {
+    display: flex !important;
+    align-items: center !important;
+    background: #242629 !important; /* Slightly lighter tone matching #1b1c1e */
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    border-radius: 6px !important; /* Increased by +2px (from 4px to 6px) */
+    max-width: 380px !important;
+    width: 100% !important;
+    height: 28px !important;
+    min-height: 28px !important;
+    margin: 0 auto 0 24px !important;
+    position: relative !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+    transition: border-color 0.2s, box-shadow 0.2s !important;
+}
+
+.bd-universal-search:focus-within {
+    border-color: #38bdf8 !important;
+    box-shadow: 0 0 0 1px #38bdf8 !important;
+}
+
+.universal-search-filter-wrapper {
+    position: relative !important;
+    display: flex !important;
+    align-items: center !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.14) !important;
+    height: 100% !important;
+}
+
+.universal-search-filter {
+    border: none !important;
+    background: transparent !important;
+    padding: 0 22px 0 10px !important;
+    height: 100% !important;
+    font-size: 12px !important;
+    color: #ffffff !important;
+    font-weight: 500 !important;
+    outline: none !important;
+    cursor: pointer !important;
+    appearance: none !important;
+    -webkit-appearance: none !important;
+}
+
+.universal-search-filter option {
+    background: #1b1c1e !important;
+    color: #ffffff !important;
+}
+
+.universal-search-filter-icon {
+    position: absolute !important;
+    right: 7px !important;
+    pointer-events: none !important;
+    font-size: 9px !important;
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.universal-search-main {
+    display: flex !important;
+    align-items: center !important;
+    flex: 1 !important;
+    position: relative !important;
+    padding: 0 8px 0 10px !important;
+    height: 100% !important;
+}
+
+.universal-search-input {
+    border: none !important;
+    background: transparent !important;
+    width: 100% !important;
+    outline: none !important;
+    font-size: 12px !important;
+    color: #ffffff !important;
+    padding: 0 !important;
+    height: 100% !important;
+}
+
+.universal-search-input::placeholder {
+    color: rgba(255, 255, 255, 0.45) !important;
+}
+
+.universal-search-icon {
+    color: rgba(255, 255, 255, 0.45) !important;
+    font-size: 12px !important;
+    margin-left: 6px !important;
+    flex-shrink: 0 !important;
+}
+
+.universal-search-loading,
+.bd\:input-clear {
+    display: none !important;
+}
+
+/* ==========================================================================
+   3. TOP BAR RIGHT: [Quick Create] [Visit Website] [My Account]
+   ========================================================================== */
+.top_menu_right.bd\:shell-top-right,
+.top_menu_right {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    flex-shrink: 0 !important;
+}
+
+.quick_links.bd\:shell-top-links,
+.quick_links {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+/* Button 1: Quick Create (Indigo/Purple #4f46e5) */
+.action-links-container.header-create-actions {
+    order: 1 !important;
+    position: relative !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 5px !important;
+    background: #4f46e5 !important;
+    color: #ffffff !important;
+    height: 28px !important;
+    line-height: 28px !important;
+    padding: 0 12px !important;
+    border-radius: 4px !important;
+    cursor: pointer !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    border: none !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2) !important;
+    user-select: none !important;
+    transition: background 0.15s ease !important;
+}
+
+.action-links-container.header-create-actions:hover {
+    background: #4338ca !important;
+    color: #ffffff !important;
+}
+
+.action-links-container.header-create-actions i {
+    color: #ffffff !important;
+    font-size: 12px !important;
+}
+
+.action-links-container.header-create-actions .dropdown_toggle {
+    font-size: 9px !important;
+    margin-left: 2px !important;
+}
+
+/* Quick Create Dropdown */
+.action-links-container.header-create-actions .action-links {
+    position: absolute !important;
+    top: 100% !important;
+    right: 0 !important;
+    margin-top: 4px !important;
+    background: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 6px !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+    width: 250px !important;
+    padding: 6px !important;
+    display: none !important;
+    z-index: 1002 !important;
+}
+
+.action-links-container.header-create-actions.open .action-links {
+    display: block !important;
+}
+
+.header-create-actions .action-links a {
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+    padding: 8px 10px !important;
+    color: #1e293b !important;
+    text-decoration: none !important;
+    border-radius: 4px !important;
+    width: 100% !important;
+    float: none !important;
+}
+
+.header-create-actions .action-links a:hover {
+    background: #f1f5f9 !important;
+}
+
+.header-create-actions .action-links a i {
+    font-size: 15px !important;
+    color: #4f46e5 !important;
+    margin-top: 1px !important;
+}
+
+.header-create-actions .action-links a span {
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    color: #1e293b !important;
+    display: block !important;
+}
+
+.header-create-actions .action-links a .blurb {
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    color: #64748b !important;
+    display: block !important;
+    margin-top: 1px !important;
+}
+
+/* Button 2: Visit Website (Vibrant Orange #e65100) */
+.header-button-link.bd\:shell-top-action {
+    order: 2 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 5px !important;
+    background: #e65100 !important;
+    color: #ffffff !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    height: 28px !important;
+    line-height: 28px !important;
+    padding: 0 12px !important;
+    border-radius: 4px !important;
+    text-decoration: none !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2) !important;
+    transition: background 0.15s ease !important;
+}
+
+.header-button-link.bd\:shell-top-action:hover {
+    background: #c2410c !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+.header-button-link.bd\:shell-top-action i {
+    font-size: 11px !important;
+}
+
+/* Button 3: My Account */
+.bd\:shell-account {
+    order: 3 !important;
+}
+
+.bd\:shell-account button {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 6px !important;
+    height: 28px !important;
+    line-height: 28px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 5px !important;
+    color: #ffffff !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    transition: color 0.15s ease !important;
+}
+
+.bd\:shell-account button:hover {
+    color: #38bdf8 !important;
+}
+
+.bd\:shell-account button i {
+    font-size: 13px !important;
+}
+
+.bd\:shell-account button .bd\:menu-caret {
+    font-size: 9px !important;
+    opacity: 0.8 !important;
+}
+
+/* ==========================================================================
+   4. LEFT SIDEBAR (EXACT WIDTH 200px, COLOR #1b1c1e, +2px FONT SIZE)
+   ========================================================================== */
+.main_sidemenu.bd\:shell-side,
+.main_sidemenu {
+    position: fixed !important;
+    top: 42px !important;
+    left: 0 !important;
+    bottom: 0 !important;
+    width: 200px !important;
+    background: #1b1c1e !important; /* User requested #1b1c1e background */
+    color: #c5d0dc !important;
+    overflow: visible !important;
+    z-index: 998 !important;
+    transition: width 0.2s ease, transform 0.2s ease !important;
+    border-right: none !important;
+}
+
+/* Custom slim scrollbar for sidebar */
+.main_sidemenu::-webkit-scrollbar {
+    width: 4px !important;
+}
+
+.main_sidemenu::-webkit-scrollbar-track {
+    background: transparent !important;
+}
+
+.main_sidemenu::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.12) !important;
+    border-radius: 4px !important;
+}
+
+.main_sidemenu::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.25) !important;
+}
+
+.main_sidemenu:not(.open) {
+    width: 55px !important;
+}
+
+.main_sidemenu.open {
+    width: 200px !important;
+}
+
+.main_sidemenu ul {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* StitchShe Logo Box (White Card Left Aligned with Menu) */
+.main_sidemenu li.website-details {
+    padding: 12px 14px 14px 14px !important;
+    background: transparent !important;
+    border: none !important;
+    text-align: left !important;
+}
+
+.main_sidemenu li.website-details .the-brand-image.the-logo-image,
+.main_sidemenu li.website-details img {
+    background: #ffffff !important;
+    border-radius: 4px !important;
+    padding: 4px 8px !important;
+    margin: 0 !important;
+    display: inline-block !important;
+    width: 140px !important;
+    max-width: 140px !important;
+    height: 36px !important;
+    max-height: 36px !important;
+    object-fit: contain !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+/* Hide extra metadata under logo */
+.main_sidemenu li.website-details ul {
+    display: none !important;
+}
+
+/* Sidebar Menu Items (Seamless, No Borders, Crisp Soft-White Text) */
+.main_sidemenu > ul > li:not(.website-details) {
+    border: none !important;
+    position: relative !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.main_sidemenu > ul > li:not(.website-details) > a {
+    display: flex !important;
+    align-items: center !important;
+    height: 38px !important;
+    min-height: 38px !important;
+    padding: 0 14px !important;
+    color: #e5e7eb !important; /* Soft crisp light text matching image */
+    text-decoration: none !important;
+    font-size: 14px !important;
+    font-weight: 600 !important; /* Semi-bold crisp font */
+    letter-spacing: 0.01em !important;
+    transition: background 0.15s ease, color 0.15s ease !important;
+    box-sizing: border-box !important;
+}
+
+.main_sidemenu > ul > li:not(.website-details) > a:hover,
+.main_sidemenu > ul > li:not(.website-details).open > a {
+    background: #252629 !important;
+    color: #ffffff !important;
+}
+
+.main_sidemenu > ul > li:not(.website-details) > a i {
+    font-size: 17px !important;
+    width: 22px !important;
+    text-align: center !important;
+    flex-shrink: 0 !important;
+    color: #94a3b8 !important; /* Soft slate outline icon */
+    margin-right: 12px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: color 0.15s ease !important;
+}
+
+.main_sidemenu > ul > li:not(.website-details) > a:hover i,
+.main_sidemenu > ul > li:not(.website-details).open > a i {
+    color: #ffffff !important;
+}
+
+/* Right Chevron (>) */
+.main_sidemenu .toggle {
+    position: absolute !important;
+    right: 14px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    color: #64748b !important;
+    font-size: 12px !important;
+    cursor: pointer !important;
+    transition: transform 0.2s ease, color 0.15s ease !important;
+    line-height: 1 !important;
+}
+
+.main_sidemenu > ul > li.open > .toggle {
+    transform: translateY(-50%) rotate(90deg) !important;
+    color: #38bdf8 !important;
+}
+
+/* Hide chevron when an item has a count badge (Interactions 3, Emails 16) */
+.main_sidemenu > ul > li:has(.badge) > .toggle,
+.main_sidemenu > ul > li .openedMatchLeads + .toggle {
+    display: none !important;
+}
+
+/* GOLDEN AMBER BADGE WITH BLACK NUMBER (#000) MATCHING IMAGE EXACTLY */
+.badge.bd\:shell-count,
+.badge {
+    background: #df9543 !important; /* Exact golden amber from reference crop */
+    color: #000000 !important; /* Black bold number */
+    padding: 2px 7px !important;
+    border-radius: 10px !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    margin-left: auto !important;
+    margin-right: 0 !important;
+    line-height: 1 !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+/* Sidebar Submenus (Flyout Dropdown on Hover matching Brilliant Directories exactly) */
+.main_sidemenu > ul > li {
+    position: relative !important;
+}
+
+.main_sidemenu > ul > li > ul {
+    display: none !important;
+    position: absolute !important;
+    left: 100% !important;
+    top: 0 !important;
+    min-width: 200px !important;
+    width: max-content !important;
+    max-width: 240px !important;
+    background: #28292b !important; /* Exact pixel sampled dark charcoal from reference: rgb(40, 41, 43) */
+    border-radius: 8px !important;
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45), 0 3px 8px rgba(0, 0, 0, 0.25) !important;
+    padding: 7px 0 !important;
+    margin: 0 !important;
+    list-style: none !important;
+    z-index: 1050 !important;
+    pointer-events: auto !important;
+}
+
+/* Invisible bridge so mouse moving to flyout never drops hover */
+.main_sidemenu > ul > li > ul::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: -15px !important;
+    width: 20px !important;
+    height: 100% !important;
+    background: transparent !important;
+}
+
+/* Open on hover of parent li OR when .hover-active / .open class is active */
+.main_sidemenu > ul > li:hover > ul,
+.main_sidemenu > ul > li.hover-active > ul {
+    display: block !important;
+    animation: bdFlyoutFadeIn 0.12s ease-out !important;
+}
+
+@keyframes bdFlyoutFadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(-4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.main_sidemenu > ul > li > ul > li {
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+    display: block !important;
+    border: none !important;
+}
+
+.main_sidemenu > ul > li > ul > li > a {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 8px !important;
+    padding: 6.5px 16px !important;
+    color: #b6b9bf !important; /* Exact extracted text color: rgb(182, 185, 191) */
+    text-decoration: none !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    line-height: 1.4 !important;
+    white-space: nowrap !important;
+    transition: background 0.12s ease, color 0.12s ease !important;
+    background: transparent !important;
+    border: none !important;
+}
+
+.main_sidemenu > ul > li > ul > li > a i.fa,
+.main_sidemenu > ul > li > ul > li > a i.bi {
+    font-size: 13px !important;
+    width: 15px !important;
+    text-align: center !important;
+    margin-right: 2px !important;
+    flex-shrink: 0 !important;
+    color: #9aa0a6 !important;
+    display: inline-block !important;
+}
+
+.main_sidemenu > ul > li > ul > li > a:hover {
+    color: #ffffff !important;
+    background: #34363a !important; /* Lighter charcoal hover highlight from reference */
+}
+
+.main_sidemenu > ul > li > ul > li > a:hover i.fa,
+.main_sidemenu > ul > li > ul > li > a:hover i.bi {
+    color: #ffffff !important;
+}
+
+/* Star Badge (Business Data) - Soft teal/mint circle with white star */
+.main_sidemenu > ul > li > ul > li > a .bd\:shell-count-star,
+.main_sidemenu > ul > li > ul > li > a .badge.bd\:shell-count-star,
+.main_sidemenu > ul > li > ul > li > a [class*="shell-count-star"],
+.main_sidemenu > ul > li > ul > li > a .badge:has(.fa-star) {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 17px !important;
+    height: 17px !important;
+    min-width: 17px !important;
+    max-width: 17px !important;
+    padding: 0 !important;
+    border-radius: 50% !important;
+    background-color: #63b39f !important; /* Extracted soft teal/mint: rgb(124, 196, 181) */
+    color: #ffffff !important;
+    margin-left: auto !important;
+    border: none !important;
+    box-shadow: none !important;
+    font-size: 0 !important;
+}
+
+.main_sidemenu > ul > li > ul > li > a .bd\:shell-count-star i,
+.main_sidemenu > ul > li > ul > li > a .badge.bd\:shell-count-star i,
+.main_sidemenu > ul > li > ul > li > a [class*="shell-count-star"] i,
+.main_sidemenu > ul > li > ul > li > a .badge:has(.fa-star) i {
+    font-size: 8.5px !important;
+    width: auto !important;
+    color: #ffffff !important;
+    margin: 0 !important;
+    line-height: 1 !important;
+    display: inline-block !important;
+}
+
+/* Numeric Count Badges (e.g. Leads [2], Reviews [1], Inbox [16]) */
+.main_sidemenu > ul > li > ul > li > a .badge:not([class*="shell-count-star"]):not(:has(.fa-star)) {
+    display: inline-block !important;
+    background-color: #c58138 !important;
+    color: #ffffff !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+    padding: 2.5px 6px !important;
+    border-radius: 10px !important;
+    margin-left: auto !important;
+    border: none !important;
+}
+
+/* Highlight parent row when hovering either the row or its flyout */
+.main_sidemenu > ul > li:not(.website-details):hover > a,
+.main_sidemenu > ul > li:not(.website-details).hover-active > a {
+    background: #28292b !important;
+    color: #ffffff !important;
+}
+
+.main_sidemenu > ul > li:not(.website-details):hover > a i,
+.main_sidemenu > ul > li:not(.website-details).hover-active > a i {
+    color: #ffffff !important;
+}
+
+.main_sidemenu > ul > li:not(.website-details):hover > .toggle,
+.main_sidemenu > ul > li:not(.website-details).hover-active > .toggle {
+    color: #ffffff !important;
+}
+
+/* Bottom Collapse Button */
+.main_sidemenu .toggle_button {
+    margin-top: 4px !important;
+    border: none !important;
+}
+
+.main_sidemenu .toggle_button a {
+    display: flex !important;
+    align-items: center !important;
+    height: 38px !important;
+    min-height: 38px !important;
+    padding: 0 14px !important;
+    color: #e5e7eb !important;
+    text-decoration: none !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    transition: background 0.15s ease, color 0.15s ease !important;
+}
+
+.main_sidemenu .toggle_button a:hover {
+    color: #ffffff !important;
+    background: #252629 !important;
+}
+
+.main_sidemenu .toggle_button a i {
+    font-size: 17px !important;
+    width: 22px !important;
+    text-align: center !important;
+    flex-shrink: 0 !important;
+    color: #94a3b8 !important;
+    margin-right: 12px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: color 0.15s ease !important;
+}
+
+.main_sidemenu .toggle_button a:hover i {
+    color: #ffffff !important;
+}
+
+/* Collapsed Mode */
+.main_sidemenu:not(.open) > ul > li:not(.website-details) > a span,
+.main_sidemenu:not(.open) .toggle,
+.main_sidemenu:not(.open) .badge {
+    display: none !important;
+}
+
+/* ==========================================================================
+   5. MAIN CONTENT FRAME & SUB-HEADER (WITH ROUNDED TOP-LEFT CANVAS CORNER)
+   ========================================================================== */
+.body_container.bd\:shell-main,
+.body_container {
+    margin-top: 42px !important;
+    margin-left: 200px !important;
+    padding: 16px 24px 28px !important;
+    min-height: calc(100vh - 42px) !important;
+    background: #ffffff !important; /* Clean white canvas matching reference image */
+    border-top-left-radius: 24px !important; /* Exact rounded corner curve seen in reference image */
+    box-shadow: -2px -2px 10px rgba(0, 0, 0, 0.06) !important;
+    transition: margin-left 0.2s ease !important;
+}
+
+.body_container:not(.menu_open) {
+    margin-left: 55px !important;
+}
+
+/* Hide green AppSumo/Webinar Banner to match the reference image */
+.app-sumo-banner,
+#adminalert:empty {
+    display: none !important;
+}
+
+/* Website Time / Subheader Bar (Exact match to reference) */
+p.website_time,
+.website_time {
+    color: #7b8b98 !important;
+    font-size: 11px !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    margin: 4px 0 12px 0 !important;
+    padding: 0 !important;
+    line-height: normal !important;
+    height: auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 12px !important;
+    width: 100% !important;
+    float: none !important;
+    clear: both !important;
+}
+
+p.website_time .show_mobile {
+    display: none !important;
+}
+
+p.website_time .hidden_mobile,
+.website_time .hidden_mobile {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 12px !important;
+    width: auto !important;
+    white-space: nowrap !important;
+}
+
+/* Refresh Live Site Button (#193144 Dark Slate Navy) */
+.admin-refresh-cache {
+    background: #193144 !important;
+    color: #ffffff !important;
+    border-radius: 4px !important;
+    padding: 0 10px !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    height: 26px !important;
+    line-height: 26px !important;
+    text-decoration: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 5px !important;
+    transition: background 0.15s !important;
+    top: 0 !important;
+    border: none !important;
+}
+
+.admin-refresh-cache:hover {
+    background: #25445c !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+.admin-refresh-cache i,
+.admin-refresh-cache .fa {
+    background: none !important;
+    padding: 0 !important;
+    font-size: 12px !important;
+}
+
+/* Back to Top Scrollup */
+.scrollup {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 34px;
+    height: 34px;
+    background: #2563eb;
+    color: #ffffff;
+    border-radius: 50%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+    z-index: 999;
+}
+
+/* ==========================================================================
+   6. RESPONSIVE DESIGN (MOBILE OVERRIDES)
+   ========================================================================== */
+@media (max-width: 900px) {
+    .bd\:shell-menu-btn {
+        display: inline-flex !important;
+    }
+
+    .body_container.bd\:shell-main,
+    .body_container {
+        margin-left: 0 !important;
+        padding: 10px !important;
+    }
+
+    .main_sidemenu.bd\:shell-side,
+    .main_sidemenu {
+        transform: translateX(-100%) !important;
+        width: 200px !important;
+    }
+
+    .main_sidemenu.open {
+        transform: translateX(0) !important;
+    }
+
+    .bd-universal-search {
+        display: none !important;
+    }
+
+    .hidden_mobile {
+        display: none !important;
+    }
+}
