@@ -2638,7 +2638,7 @@ INSTEAD: If custom CSS rules are needed, add them directly into the DESIGN SETTI
                 gmapScriptLoading = true;
                 gmapScriptPromise = new Promise((resolve, reject) => {
                     window.isSubmittingMainSearch = false;
-                    let mapUri = "https://maps.googleapis.com/maps/api/js?v=quarterly&libraries=places&region=IN&callback=initializeGoogleMaps&language=en&key=AIzaSyB5jOVLsJBkI5tSeaJTEcOqkzCbVtArdXE";
+                    let mapUri = "";
 
                     let script = document.createElement('script');
                     script.type = 'text/javascript';
